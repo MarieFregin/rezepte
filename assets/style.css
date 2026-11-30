@@ -99,3 +99,13 @@ ol.steps li::after{content:"";display:block;clear:both}
 @media print{.source a[href*="youtube"]::after{content:none}.source a[href*="youtube"]{display:none}}
 @media print{ol.steps li::before,ol.steps li.done::before{background:none;color:#000;border:1.2pt solid #000}.chips li{background:none;border:.8pt solid #999}.note{background:none}}
 @media print{body{font-size:9.5pt;line-height:1.28}@page{size:A4;margin:10mm 12mm}}
+@media print{
+  body{font-size:9pt;line-height:1.25}
+  .lead{display:none}
+  h2{font-size:11pt}
+  ol.steps li{padding:2pt 0 2pt 22pt}
+  .ill{width:20px;height:20px}
+  .card h2:first-child{margin-top:0}
+  .grid{gap:12pt}
+  @page{size:A4;margin:10mm}
+}
