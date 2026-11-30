@@ -4,20 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rezepte</title>
-<style>
-:root{--bg:#fbfaf7;--fg:#222;--mut:#666}
-@media (prefers-color-scheme:dark){:root{--bg:#1b1b1b;--fg:#eee;--mut:#aaa}}
-body{background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif;max-width:640px;margin:0 auto;padding:16px}
-a{color:inherit}li{margin:.4em 0}.mut{color:var(--mut)}
-</style>
+<meta name="description" content="Unsere Familienrezepte, mit einem Tipp in die Bring!-Einkaufsliste.">
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
+<div class="wrap">
 <h1>Rezepte</h1>
-<p class="mut">Jedes Rezept hat einen Button, der die Zutaten in Bring! übernimmt.</p>
-<ul>
+<p class="lead">Unsere Familienrezepte. Jedes Rezept schickt seine Zutaten mit einem Tipp an Bring!</p>
+<ul class="index-list">
 <!-- RECIPES -->
-<li><a href="coq-au-vin/">Coq au Vin</a> <span class="mut">· 4 Portionen · Vortag marinieren</span></li>
-<li><a href="strassenmais-beef-bowls/">Süßkartoffel-Beef-Bowls mit Street-Corn</a> <span class="mut">· 4 Portionen · 35 min</span></li>
+<li><a class="card" href="coq-au-vin/"><strong>Coq au Vin</strong><span>4 Portionen · Hähnchen in Rotwein · am Vortag marinieren</span></a></li>
+<li><a class="card" href="strassenmais-beef-bowls/"><strong>Süßkartoffel-Beef-Bowls mit Street-Corn</strong><span>4 Portionen · 35 Min. · viel Eiweiß</span></a></li>
 </ul>
+</div>
 </body>
 </html>

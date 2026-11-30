@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Coq au Vin</title>
 <meta name="description" content="Französischer Hähnchen-Schmortopf in Rotwein mit Speck, Champignons und Schalotten. 4 Portionen.">
+<link rel="stylesheet" href="../assets/style.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -53,65 +54,93 @@
   ]
 }
 </script>
-<style>
-:root{--bg:#fbfaf7;--fg:#222;--mut:#666;--box:#f0ece4}
-@media (prefers-color-scheme:dark){:root{--bg:#1b1b1b;--fg:#eee;--mut:#aaa;--box:#2a2724}}
-body{background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif;max-width:640px;margin:0 auto;padding:16px}
-h1{font-size:1.5rem;margin:.2em 0}h3{margin-bottom:.2em}.mut{color:var(--mut)}a{color:inherit}
-a.bring{display:inline-block;background:#e94f3d;color:#fff;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:600;margin:12px 0}
-.box{background:var(--box);border-radius:10px;padding:10px 14px;margin:12px 0}
-li{margin:.25em 0}
-</style>
 </head>
 <body>
-<p><a href="../">← Alle Rezepte</a></p>
-<h1>Coq au Vin</h1>
-<p class="mut">4 Portionen · 1 Std. 50 Min. (aktiv ca. 50 Min.) + Marinieren über Nacht</p>
-<a class="bring" href="https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Falfstable.github.io%2Frezepte%2Fcoq-au-vin%2F&amp;source=web&amp;baseQuantity=4&amp;requestedQuantity=4">In Bring! übernehmen</a>
-<div class="box"><strong>Früh anfangen:</strong> Das Hähnchen muss 12–24 Std. im Wein marinieren, also am Vortag ansetzen. Am besten schmeckt es, wenn der fertige Schmortopf noch eine Nacht durchzieht und dann sanft aufgewärmt wird.</div>
+<div class="wrap">
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs><style>.o{fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}.a{fill:var(--accent,#b5452b);opacity:.85}.s{fill:var(--soft,#f3ece2)}</style></defs>
+<symbol id="cut" viewBox="0 0 64 64"><rect class="s" x="6" y="34" width="44" height="20" rx="4"/><rect class="o" x="6" y="34" width="44" height="20" rx="4"/><path class="o" d="M30 30 52 8c3-3 7 1 4 4L36 32"/><rect class="a" x="12" y="40" width="7" height="7" rx="1.5"/><rect class="a" x="22" y="42" width="7" height="7" rx="1.5"/><rect class="a" x="16" y="30" width="6" height="6" rx="1.5"/></symbol>
+<symbol id="marinate" viewBox="0 0 64 64"><path class="s" d="M8 30h48c0 14-10 24-24 24S8 44 8 30z"/><path class="a" d="M12 34h40c-2 9-10 16-20 16s-18-7-20-16z"/><path class="o" d="M8 30h48c0 14-10 24-24 24S8 44 8 30z"/><path class="o" d="M24 22c0-6 4-10 10-12M34 22c2-5 6-8 12-8"/><circle class="o" cx="50" cy="10" r="0"/></symbol>
+<symbol id="fridge" viewBox="0 0 64 64"><rect class="s" x="16" y="4" width="32" height="56" rx="5"/><rect class="o" x="16" y="4" width="32" height="56" rx="5"/><path class="o" d="M16 24h32M22 12v6M22 30v10"/><path class="a" d="M36 36l2-4 2 4 4 .5-3 3 1 4-4-2-4 2 1-4-3-3z"/></symbol>
+<symbol id="dry" viewBox="0 0 64 64"><rect class="s" x="8" y="22" width="48" height="30" rx="6"/><path class="o" d="M8 28c0-3 3-6 6-6h36c3 0 6 3 6 6v18c0 3-3 6-6 6H14c-3 0-6-3-6-6z"/><path class="o" d="M16 30c4 3 8 3 12 0s8-3 12 0 8 3 12 0"/><path class="a" d="M22 14c0 3-2 4-2 6a2 2 0 0 0 4 0c0-2-2-3-2-6zM40 10c0 3-2 4-2 6a2 2 0 0 0 4 0c0-2-2-3-2-6z"/></symbol>
+<symbol id="simmer" viewBox="0 0 64 64"><path class="s" d="M10 28h44v20a8 8 0 0 1-8 8H18a8 8 0 0 1-8-8z"/><path class="a" d="M12 34h40v14a6 6 0 0 1-6 6H18a6 6 0 0 1-6-6z"/><path class="o" d="M10 28h44v20a8 8 0 0 1-8 8H18a8 8 0 0 1-8-8zM4 30h6M54 30h6"/><path class="o" d="M22 20c-2-3 2-5 0-8M32 20c-2-3 2-5 0-8M42 20c-2-3 2-5 0-8"/></symbol>
+<symbol id="oven" viewBox="0 0 64 64"><rect class="s" x="6" y="8" width="52" height="50" rx="6"/><rect class="o" x="6" y="8" width="52" height="50" rx="6"/><path class="o" d="M6 20h52"/><circle class="o" cx="16" cy="14" r="2"/><circle class="o" cx="26" cy="14" r="2"/><rect class="o" x="14" y="28" width="36" height="22" rx="3"/><path class="a" d="M22 44c0-5 4-6 4-10 3 2 4 5 4 7 1-1 2-3 2-5 3 3 4 5 4 8a7 7 0 0 1-14 0z"/></symbol>
+<symbol id="sear" viewBox="0 0 64 64"><ellipse class="s" cx="28" cy="40" rx="22" ry="10"/><path class="o" d="M6 38c0 7 10 12 22 12s22-5 22-12M50 40h12"/><ellipse class="o" cx="28" cy="38" rx="22" ry="8"/><path class="a" d="M16 36c2-4 8-5 12-4s8 2 10 0c3 2 2 6-2 7-5 1-14 2-20-3z"/><path class="o" d="M18 24l-2-6M28 22v-8M38 24l2-6"/></symbol>
+<symbol id="stir" viewBox="0 0 64 64"><path class="s" d="M8 32h48v12a10 10 0 0 1-10 10H18A10 10 0 0 1 8 44z"/><path class="a" d="M12 38h40v6a6 6 0 0 1-6 6H18a6 6 0 0 1-6-6z"/><path class="o" d="M8 32h48v12a10 10 0 0 1-10 10H18A10 10 0 0 1 8 44zM34 40 50 6"/><path class="o" d="M22 44c4-3 10 3 14 0"/></symbol>
+<symbol id="pour" viewBox="0 0 64 64"><path class="s" d="M10 40h40v10a8 8 0 0 1-8 8H18a8 8 0 0 1-8-8z"/><path class="o" d="M10 40h40v10a8 8 0 0 1-8 8H18a8 8 0 0 1-8-8z"/><path class="o" d="M30 6h18l4 6-10 14H32l-6-8z"/><path class="a" d="M28 22c-2 4-3 8-3 14h3c0-6 1-9 3-13z"/></symbol>
+<symbol id="serve" viewBox="0 0 64 64"><ellipse class="s" cx="32" cy="38" rx="26" ry="16"/><ellipse class="o" cx="32" cy="38" rx="26" ry="16"/><ellipse class="o" cx="32" cy="38" rx="16" ry="9"/><path class="a" d="M22 37c2-5 8-6 12-5s8 2 8 5-6 6-11 6-10-2-9-6z"/><path class="o" d="M28 16c-1-3 2-5 1-8M36 16c-1-3 2-5 1-8"/></symbol>
+<symbol id="mix" viewBox="0 0 64 64"><path class="s" d="M6 28h52c0 15-12 26-26 26S6 43 6 28z"/><path class="o" d="M6 28h52c0 15-12 26-26 26S6 43 6 28z"/><circle class="a" cx="22" cy="36" r="3"/><circle class="a" cx="32" cy="40" r="3"/><circle class="a" cx="42" cy="35" r="3"/><circle class="a" cx="28" cy="46" r="2.5"/><path class="o" d="M40 30 54 6"/></symbol>
+<symbol id="taste" viewBox="0 0 64 64"><path class="o" d="M10 54 38 26"/><ellipse class="s" cx="46" cy="18" rx="10" ry="7" transform="rotate(-45 46 18)"/><ellipse class="o" cx="46" cy="18" rx="10" ry="7" transform="rotate(-45 46 18)"/><path class="a" d="M42 20c2-4 6-6 8-6 0 4-4 8-8 8z"/></symbol>
+</svg>
 
+<a class="back" href="../">← Alle Rezepte</a>
+<h1>Coq au Vin</h1>
+<p class="lead">Französischer Schmortopf: Hähnchen in Rotwein mit Speck, Champignons und Schalotten.</p>
+<ul class="chips"><li>4 Portionen</li><li>1 Std. 50 Min.</li><li>aktiv ca. 50 Min.</li><li>+ über Nacht marinieren</li></ul>
+<div class="actions">
+  <a class="btn primary" href="https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Falfstable.github.io%2Frezepte%2Fcoq-au-vin%2F&amp;source=web&amp;baseQuantity=4&amp;requestedQuantity=4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/></svg>In Bring! übernehmen</a>
+  <button class="btn" id="print" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a1 1 0 0 1-1-1v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1h-2"/><path d="M6 14h12v7H6z"/></svg>Drucken</button>
+  <button class="btn" id="wake" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>Bildschirm anlassen</button>
+</div>
+<div class="note"><strong>Früh anfangen:</strong> Das Hähnchen muss 12–24 Std. im Wein marinieren, also am Vortag ansetzen. Am besten schmeckt es, wenn der fertige Topf noch eine Nacht durchzieht und sanft aufgewärmt wird.</div>
+<div class="grid">
+<section class="card ingredients">
 <h2>Zutaten</h2>
+<p class="hint">Antippen zum Abhaken.</p>
 <h3>Marinade</h3>
-<ul>
-<li>4 Hähnchenoberkeulen mit Haut und Knochen (je ca. 220 g)</li>
-<li>4 Hähnchenunterkeulen</li>
-<li>12 kleine Schalotten (oder 16 Perlzwiebeln), geschält</li>
-<li>1 Lorbeerblatt, 3–4 Zweige Thymian</li>
-<li>750 ml trockener Rotwein, z. B. Spätburgunder (Pinot Noir)</li>
+<ul class="check">
+<li><label><input type="checkbox"><span><span class="qty">4</span> Hähnchenoberkeulen mit Haut und Knochen (je ca. 220 g)</span></label></li>
+<li><label><input type="checkbox"><span><span class="qty">4</span> Hähnchenunterkeulen</span></label></li>
+<li><label><input type="checkbox"><span><span class="qty">12</span> kleine Schalotten, geschält (oder 16 Perlzwiebeln)</span></label></li>
+<li><label><input type="checkbox"><span><span class="qty">1</span> Lorbeerblatt</span></label></li>
+<li><label><input type="checkbox"><span><span class="qty">3–4</span> Zweige Thymian</span></label></li>
+<li><label><input type="checkbox"><span><span class="qty">750 ml</span> trockener Rotwein, z. B. Spätburgunder</span></label></li>
 </ul>
 <h3>Schmortopf</h3>
-<ul>
-<li>3 EL Rapsöl, ¾ TL Salz, ½ TL Pfeffer</li>
-<li>150 g geräucherter Bauchspeck am Stück, in 1 × 2,5 cm Stifte</li>
-<li>400 g braune Champignons, halbiert</li>
-<li>60 g Butter</li>
-<li>3 Knoblauchzehen, fein gehackt</li>
-<li>2 EL Tomatenmark</li>
-<li>60 g Mehl (Type 405)</li>
-<li>750 ml Rinderfond, möglichst salzarm</li>
-<li>2 EL gehackte Petersilie zum Servieren</li>
+<ul class="check">
+<li><label><input type="checkbox"><span><span class="qty">3 EL</span> Rapsöl</span></label></li>
+<li><label><input type="checkbox"><span>¾ TL Salz, ½ TL Pfeffer</span></label></li>
+<li><label><input type="checkbox"><span><span class="qty">150 g</span> geräucherter Bauchspeck am Stück, in Stiften</span></label></li>
+<li><label><input type="checkbox"><span><span class="qty">400 g</span> braune Champignons, halbiert</span></label></li>
+<li><label><input type="checkbox"><span><span class="qty">60 g</span> Butter</span></label></li>
+<li><label><input type="checkbox"><span><span class="qty">3</span> Knoblauchzehen, fein gehackt</span></label></li>
+<li><label><input type="checkbox"><span><span class="qty">2 EL</span> Tomatenmark</span></label></li>
+<li><label><input type="checkbox"><span><span class="qty">60 g</span> Mehl (Type 405)</span></label></li>
+<li><label><input type="checkbox"><span><span class="qty">750 ml</span> Rinderfond, möglichst salzarm</span></label></li>
 </ul>
-
+<h3>Zum Servieren</h3>
+<ul class="check">
+<li><label><input type="checkbox"><span><span class="qty">2 EL</span> gehackte Petersilie</span></label></li>
+</ul>
+</section>
+<section class="card">
 <h2>Zubereitung</h2>
-<ol>
-<li><strong>Am Vortag marinieren:</strong> Hähnchen, Schalotten, Lorbeer und Thymian in einer Glas- oder Keramikschüssel mit Wein bedecken, 12–24 Std. in den Kühlschrank.</li>
-<li><strong>Abgießen:</strong> Wein und Kräuter aufheben, Hähnchen und Schalotten trennen. Hähnchen sehr gut trocken tupfen, sonst bräunt es nicht.</li>
-<li><strong>Wein einkochen:</strong> sprudelnd auf die Hälfte reduzieren (ca. 10–15 Min.), Schaum abschöpfen.</li>
-<li><strong>Ofen</strong> auf 180 °C Ober-/Unterhitze (160 °C Umluft). Hähnchen salzen und pfeffern.</li>
-<li><strong>Hähnchen anbraten,</strong> mittelhohe Hitze, im ofenfesten Bräter (ca. 26 cm): Oberkeulen Hautseite 2–3 Min. bis tief goldbraun, 1 Min. Rückseite. Unterkeulen rundum ca. 5 Min. Herausnehmen.</li>
-<li><strong>Getrennt bräunen:</strong> Speck ca. 3 Min., dann Champignons ca. 5 Min., dann Schalotten ca. 5 Min., jeweils bis goldbraun. Verbranntes am Boden abkratzen, das macht die Soße bitter.</li>
-<li><strong>Roux:</strong> Butter schmelzen, Knoblauch 1 Min., Tomatenmark 2 Min., Mehl 2 Min. unter Rühren.</li>
-<li><strong>Ablöschen:</strong> Fond langsam unter Rühren angießen, bis alles glatt ist, dann den eingekochten Wein dazu.</li>
-<li><strong>Schmoren:</strong> alles zurück in den Topf inkl. Kräuter, aufkochen, zugedeckt 45 Min. in den Ofen. Fertig, wenn das Fleisch sehr zart ist und sich leicht vom Knochen löst (Keule mind. 85 °C Kerntemperatur).</li>
-<li><strong>Soße:</strong> abschmecken. Zu dünn? Offen bei schwacher Hitze einköcheln, aber etwas dünner lassen, sie dickt nach. Mit Petersilie servieren.</li>
+<p class="hint">Schritt antippen, wenn erledigt. <button id="reset" class="no-print" type="button" style="background:none;border:0;color:var(--accent);font:inherit;cursor:pointer;padding:0">Zurücksetzen</button></p>
+<ol class="steps">
+<li><svg class="ill" aria-hidden="true"><use href="#marinate"/></svg><strong>Am Vortag marinieren.</strong>Hähnchen, Schalotten, Lorbeer und Thymian in einer Glas- oder Keramikschüssel mit Wein bedecken. <span class="timer">12–24 Std.</span> in den Kühlschrank.</li>
+<li><svg class="ill" aria-hidden="true"><use href="#dry"/></svg><strong>Abgießen und trocken tupfen.</strong>Wein und Kräuter aufheben, Hähnchen und Schalotten trennen. Hähnchen sehr gut trocken tupfen, sonst bräunt es nicht.</li>
+<li><svg class="ill" aria-hidden="true"><use href="#simmer"/></svg><strong>Wein auf die Hälfte einkochen.</strong>Sprudelnd kochen, <span class="timer">10–15 Min.</span>, Schaum abschöpfen. Parallel: Ofen auf 180 °C Ober-/Unterhitze (160 °C Umluft), Hähnchen salzen und pfeffern.</li>
+<li><svg class="ill" aria-hidden="true"><use href="#sear"/></svg><strong>Hähnchen anbraten, mittelhohe Hitze.</strong>Im ofenfesten Bräter (ca. 26 cm) in Öl: Oberkeulen auf der Hautseite <span class="timer">2–3 Min.</span> bis tief goldbraun, <span class="timer">1 Min.</span> Rückseite. Unterkeulen rundum <span class="timer">ca. 5 Min.</span> Herausnehmen.</li>
+<li><svg class="ill" aria-hidden="true"><use href="#sear"/></svg><strong>Speck, Pilze, Schalotten getrennt bräunen.</strong>Nacheinander: Speck <span class="timer">3 Min.</span>, Champignons <span class="timer">5 Min.</span>, Schalotten <span class="timer">5 Min.</span>, jeweils bis goldbraun. Verbranntes am Boden abkratzen, das macht die Soße bitter.</li>
+<li><svg class="ill" aria-hidden="true"><use href="#stir"/></svg><strong>Roux anschwitzen.</strong>Butter schmelzen. Knoblauch <span class="timer">1 Min.</span>, Tomatenmark <span class="timer">2 Min.</span>, Mehl <span class="timer">2 Min.</span>, dabei rühren.</li>
+<li><svg class="ill" aria-hidden="true"><use href="#pour"/></svg><strong>Ablöschen.</strong>Fond langsam unter ständigem Rühren angießen, bis alles glatt ist. Dann den eingekochten Wein einrühren.</li>
+<li><svg class="ill" aria-hidden="true"><use href="#oven"/></svg><strong>Im Ofen schmoren.</strong>Alles zurück in den Topf, Kräuter dazu, aufkochen. Zugedeckt <span class="timer">45 Min.</span> in den Ofen. Fertig, wenn das Fleisch sehr zart ist und sich leicht vom Knochen löst (Keule mind. 85 °C Kerntemperatur).</li>
+<li><svg class="ill" aria-hidden="true"><use href="#taste"/></svg><strong>Soße abschmecken.</strong>Mit Salz abschmecken. Zu dünn? Offen bei schwacher Hitze einköcheln, aber etwas dünner lassen, sie dickt beim Stehen nach.</li>
+<li><svg class="ill" aria-hidden="true"><use href="#serve"/></svg><strong>Servieren.</strong>Mit Petersilie bestreuen, mit Kartoffelpüree oder Bandnudeln servieren.</li>
 </ol>
-
+</section>
+</div>
+<section class="card video-wrap">
+<h2>Video zum Originalrezept</h2>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/hJswLfXL_GA" title="Coq au Vin Video" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+</section>
+<section class="card">
 <h2>Dazu</h2>
-<p><strong>Beilage:</strong> Kartoffelpüree oder breite Bandnudeln, dazu ein Baguette zum Auftunken.<br>
-<strong>Getränk:</strong> ein trockener Spätburgunder, gern derselbe wie im Topf, z. B. aus Württemberg oder Baden.</p>
-<p class="mut">Hinweis: Beim Schmoren verkocht viel, aber nicht der ganze Alkohol. Für Kinder selbst abwägen.</p>
-
-<h2>Quelle</h2>
-<p>Angepasst nach <a href="https://www.recipetineats.com/coq-au-vin/">Coq au Vin von RecipeTin Eats</a> · <a href="https://www.youtube.com/watch?v=hJswLfXL_GA">Video auf YouTube</a></p>
+<p><strong>Beilage:</strong> Kartoffelpüree oder breite Bandnudeln, dazu Baguette zum Auftunken.<br><strong>Getränk:</strong> ein trockener Spätburgunder, gern derselbe wie im Topf, z. B. aus Württemberg oder Baden.</p>
+<p class="source">Beim Schmoren verkocht viel, aber nicht der ganze Alkohol. Für Kinder selbst abwägen.</p>
+<p class="source">Angepasst nach <a href="https://www.recipetineats.com/coq-au-vin/">Coq au Vin von RecipeTin Eats</a> · <a href="https://www.youtube.com/watch?v=hJswLfXL_GA">Video auf YouTube</a></p>
+</section>
+</div>
+<script src="../assets/app.js"></script>
 </body>
 </html>
