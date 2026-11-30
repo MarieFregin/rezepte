@@ -20,5 +20,7 @@ Checker: https://getbring.com/en/integration-check
    - the visible recipe text,
    - the Bring button `href` (URL-encoded page URL, `baseQuantity` = servings).
 3. Optional: `<slug>/recipe.json` in Bring's own JSON format (`items: [{itemId, spec}]`). Fallback only: no scaling.
-4. Add a line to the list in `/index.html`.
+4. Add a card to the list in `/index.html`.
+
+Layout: all pages share `assets/style.css` (phone-first, dark mode, print layout) and `assets/app.js` (tick-off ingredients/steps, print button, keep-screen-on). Step illustrations are drawn SVG symbols from `assets/icons.svg`, inlined at the top of each page and used as `<svg class="ill"><use href="#sear"/></svg>` (available: cut, marinate, fridge, dry, simmer, oven, sear, stir, pour, serve, mix, taste). Never copy photos from source sites onto this public site.
 5. Push to `main`. GitHub Pages publishes within about a minute.
