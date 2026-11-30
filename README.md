@@ -24,3 +24,5 @@ Checker: https://getbring.com/en/integration-check
 
 Layout: all pages share `assets/style.css` (phone-first, dark mode, print layout) and `assets/app.js` (tick-off ingredients/steps, print button, keep-screen-on). Step illustrations are drawn SVG symbols from `assets/icons.svg`, inlined at the top of each page and used as `<svg class="ill"><use href="#sear"/></svg>` (available: cut, marinate, fridge, dry, simmer, oven, sear, stir, pour, serve, mix, taste). Never copy photos from source sites onto this public site.
 5. Push to `main`. GitHub Pages publishes within about a minute.
+
+Print: every recipe must fit on one A4 page. Check with Playwright `page.pdf({format:'A4'})` and count pages before pushing; shorten text if it spills.
