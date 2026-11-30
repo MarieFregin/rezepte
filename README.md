@@ -1,2 +1,24 @@
 # rezepte
 Our family recipes as web pages, with one-tap ingredient import into the Bring! app.
+
+Live: https://alfstable.github.io/rezepte/
+
+## How it works
+Bring's "import recipe" link hands Bring the URL of a public page. Bring's server fetches the page, reads the schema.org `Recipe` data in it and offers the ingredients in the app.
+
+    https://api.getbring.com/rest/bringrecipes/deeplink?url=<URL-encoded page URL>&source=web&baseQuantity=<servings>&requestedQuantity=<servings>
+
+Guide: https://sites.google.com/getbring.com/bring-import-dev-guide/web-to-app-integration
+Checker: https://getbring.com/en/integration-check
+
+## Adding a recipe
+1. Copy `strassenmais-beef-bowls/` to a new folder `<slug>/` (lowercase, hyphens, no umlauts).
+2. In `<slug>/index.html` update:
+   - the JSON-LD block: `name`, `url`, `recipeYield`, times, `recipeIngredient`, `recipeInstructions`.
+     Write each ingredient as `<amount> <unit> <German name>`, e.g. `800 g Süßkartoffeln`, `1 Bund Frühlingszwiebeln`; Bring splits it into item + amount and scales it.
+     Pantry items without an amount (`Salz`) are fine.
+   - the visible recipe text,
+   - the Bring button `href` (URL-encoded page URL, `baseQuantity` = servings).
+3. Optional: `<slug>/recipe.json` in Bring's own JSON format (`items: [{itemId, spec}]`). Fallback only: no scaling.
+4. Add a line to the list in `/index.html`.
+5. Push to `main`. GitHub Pages publishes within about a minute.
