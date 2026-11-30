@@ -70,9 +70,32 @@ section+section,.grid+section{margin-top:16px}
   .note{border-left-color:#000}
   a{color:#000;text-decoration:none}
   .source a::after{content:" (" attr(href) ")";font-size:9pt}
-  @page{margin:15mm}
 }
 .ill{float:right;width:56px;height:56px;margin:0 0 6px 10px;color:var(--fg)}
 ol.steps li.done .ill{opacity:.4}
 ol.steps li::after{content:"";display:block;clear:both}
 @media print{.ill{width:36px;height:36px}}
+
+@media print{
+  body{font-size:10pt;line-height:1.3}
+  h1{font-size:17pt;margin:0 0 2pt}
+  h2{font-size:12pt;margin:0 0 4pt}
+  h3{font-size:7.5pt;margin:6pt 0 2pt}
+  .lead{margin:0 0 4pt}
+  .chips{gap:4px;margin:0 0 6pt}.chips li{padding:1px 8px;font-size:8.5pt}
+  .note{padding:5pt 8pt;margin:0 0 8pt}
+  .grid{gap:14pt}
+  ul.check label{padding:1.5pt 0;gap:0}
+  ul.check li{border-bottom:0}
+  ol.steps li{padding:3pt 0 3pt 24pt}
+  ol.steps li+li{margin-top:0}
+  ol.steps li::before,ol.steps li.done::before{width:16pt;height:16pt;top:3pt;font-size:8pt}
+  .ill{width:24px;height:24px;margin:0 0 0 6px}
+  .timer{padding:0 2px;background:none;font-weight:700}
+  section+section,.grid+section{margin-top:8pt}
+  .source{font-size:8pt;margin:2pt 0}
+  @page{size:A4;margin:12mm}
+}
+@media print{.source a[href*="youtube"]::after{content:none}.source a[href*="youtube"]{display:none}}
+@media print{ol.steps li::before,ol.steps li.done::before{background:none;color:#000;border:1.2pt solid #000}.chips li{background:none;border:.8pt solid #999}.note{background:none}}
+@media print{body{font-size:9.5pt;line-height:1.28}@page{size:A4;margin:10mm 12mm}}
