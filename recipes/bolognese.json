@@ -1,0 +1,53 @@
+{
+  "name": "Ragù alla Bolognese",
+  "short": "Zweierlei Hack, Tomate und Wein, stundenlang leise geköchelt.",
+  "lead": "Wie bei der Nonna in Bologna: Gemüse, zweierlei Hack, Tomate, ein Schluck Wein und Milch, dann Stunden leises Köcheln.",
+  "description": "Bolognese wie bei der Nonna: Soffritto, Schweine- und Rinderhack, Tomate, Wein und Milch, 4–5 Stunden geköchelt. Nach Vincenzo's Plate, angepasst.",
+  "added": "2026-12-01",
+  "icon": "pasta",
+  "servings": 4,
+  "time": { "prep": 15, "cook": 300, "active": 45 },
+  "category": "Hauptgericht",
+  "cuisine": "Italienisch",
+  "tags": ["Pasta", "Rind", "Schwein", "Vorkochen", "Einfrieren", "Wochenende"],
+  "early": "Die Soße köchelt 4–5 Std., also gut 5½ Std. vor dem Essen loslegen. Unter 3 Std. wird das Fleisch spürbar weniger zart. Am Vortag gekocht schmeckt sie sogar besser, und Reste lassen sich portionsweise einfrieren.",
+  "ingredients": [
+    { "group": "Soffritto", "items": [
+      { "q": "1", "name": "Zwiebel", "note": "fein gewürfelt" },
+      { "q": "2", "name": "Karotten", "note": "fein gewürfelt" },
+      { "q": "2 Stangen", "name": "Staudensellerie", "note": "fein gewürfelt" },
+      { "q": "3 EL", "name": "Olivenöl", "note": "(nativ extra)" }
+    ]},
+    { "group": "Ragù", "items": [
+      { "q": "350 g", "name": "Schweinehackfleisch" },
+      { "q": "300 g", "name": "Rinderhackfleisch", "note": "(im Original ein Teil Kalb; gemischtes Hack geht auch)" },
+      { "q": "150 ml", "name": "trockener Rotwein", "note": "z. B. Sangiovese" },
+      { "q": "700 g", "name": "passierte Tomaten", "note": "(1 Flasche)" },
+      { "q": "400 g", "name": "geschälte Tomaten", "note": "(1 Dose)" },
+      { "q": "100 g", "name": "Tomatenmark" },
+      { "q": "ca. 1 l", "name": "heißes Wasser", "note": "aus dem Wasserkocher", "bring": false },
+      { "q": "150 ml", "name": "Vollmilch" },
+      { "name": "Salz, Pfeffer", "bring": ["Salz", "Pfeffer"] }
+    ]},
+    { "group": "Zum Servieren", "items": [
+      { "q": "400 g", "name": "Pappardelle", "note": "oder Tagliatelle (Eiernudeln)" },
+      { "q": "60 g", "name": "Parmigiano Reggiano", "note": "frisch gerieben" }
+    ]}
+  ],
+  "steps": [
+    { "icon": "cut", "title": "Soffritto schneiden.", "text": "Zwiebel, Karotten und Sellerie in ca. 5 mm kleine Würfel." },
+    { "icon": "stir", "title": "Gemüse dünsten, mittlere Hitze.", "text": "Im großen, schweren Topf in Olivenöl: Zwiebel [ca. 5 Min.] bis glasig und leicht golden, dann Karotten und Sellerie [4–5 Min.] mit." },
+    { "icon": "pour", "title": "Halben Wein verkochen.", "text": "Hälfte angießen, bei schwacher Hitze einkochen, bis es nicht mehr nach Wein riecht." },
+    { "icon": "sear", "title": "Hack braten, mittelhohe Hitze.", "text": "Fein zerdrücken, nur Salz und Pfeffer. [10–15 Min.], bis alles gebräunt und die Flüssigkeit verdampft ist. Dann restlichen Wein angießen und wieder verkochen." },
+    { "icon": "simmer", "title": "Tomaten dazu, leise köcheln.", "text": "Passata, Tomatenmark und geschälte Tomaten rein, Tomaten zerdrücken. Passataflasche mit etwas Wasser ausspülen, dazu. Aufkochen, dann kleinste Stufe, offen [1,5 Std.]" },
+    { "icon": "pour", "title": "Heißes Wasser einrühren.", "text": "Ca. 600 ml, dann abschmecken." },
+    { "icon": "simmer", "title": "Weiter köcheln, offen.", "text": "Noch [2,5–3,5 Std.], nur einzelne Blasen, ab und zu rühren. Zu dick oder setzt an: Schluck heißes Wasser nach. Fertig, wenn sie dunkel ziegelrot ist, Fett am Rand glänzt und das Fleisch ganz zart ist." },
+    { "icon": "stir", "title": "Milch einrühren.", "text": "[5 Min.] weiter köcheln. Parallel 4 l Wasser mit 1 EL Salz aufkochen." },
+    { "icon": "mix", "title": "Nudeln in der Soße schwenken.", "text": "Pappardelle 1 Min. kürzer als auf der Packung kochen. In einer großen Pfanne 2 Kellen Soße bei schwacher Hitze, Nudeln und ca. 150 ml Nudelwasser dazu, schwenken, bis alles glänzt. Mehr Soße, nochmal schwenken." },
+    { "icon": "serve", "title": "Servieren.", "text": "Mit frisch geriebenem Parmigiano." }
+  ],
+  "side": "Grüner Salat mit Zitrone und Olivenöl.",
+  "drink": "Ein trockener Lambrusco (Grasparossa secco) aus der Emilia oder ein Sangiovese di Romagna.",
+  "source": { "title": "Authentic Bolognese Sauce", "by": "Vincenzo's Plate", "url": "https://www.vincenzosplate.com/authentic-bolognese-sauce/", "remark": "Original für 6 Portionen" },
+  "video": { "youtube": "Gyz7s3cFjZU", "name": "How to Make Authentic Bolognese Sauce Like a Nonna from Bologna" }
+}

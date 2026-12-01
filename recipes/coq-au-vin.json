@@ -1,0 +1,55 @@
+{
+  "name": "Coq au Vin",
+  "short": "Hähnchen in Rotwein mit Speck, Champignons und Schalotten.",
+  "lead": "Französischer Schmortopf: Hähnchen in Rotwein mit Speck, Champignons und Schalotten.",
+  "description": "Französischer Hähnchen-Schmortopf in Rotwein mit Speck, Champignons und Schalotten. Nach RecipeTin Eats, angepasst.",
+  "added": "2026-11-30",
+  "icon": "pot",
+  "servings": 4,
+  "time": { "prep": 20, "cook": 90, "active": 50, "extra": "+ über Nacht marinieren" },
+  "category": "Hauptgericht",
+  "cuisine": "Französisch",
+  "tags": ["Geflügel", "Schmorgericht", "Gäste", "Am Vortag", "Wochenende"],
+  "early": "Das Hähnchen muss 12–24 Std. im Wein marinieren, also am Vortag ansetzen. Am besten schmeckt es, wenn der fertige Topf noch eine Nacht durchzieht und sanft aufgewärmt wird.",
+  "ingredients": [
+    { "group": "Marinade", "items": [
+      { "q": "4", "name": "Hähnchenoberkeulen", "note": "mit Haut und Knochen (je ca. 220 g)" },
+      { "q": "4", "name": "Hähnchenunterkeulen" },
+      { "q": "12", "name": "kleine Schalotten", "note": "geschält (oder 16 Perlzwiebeln)", "bring": "12 Schalotten" },
+      { "q": "1", "name": "Lorbeerblatt" },
+      { "q": "3–4 Zweige", "name": "Thymian", "bring": "1 Bund Thymian" },
+      { "q": "750 ml", "name": "trockener Rotwein", "note": "z. B. Spätburgunder" }
+    ]},
+    { "group": "Schmortopf", "items": [
+      { "q": "3 EL", "name": "Rapsöl" },
+      { "q": "¾ TL", "name": "Salz", "note": "und ½ TL Pfeffer", "bring": ["Salz", "Pfeffer"] },
+      { "q": "150 g", "name": "geräucherter Bauchspeck", "note": "am Stück, in Stiften", "bring": "150 g Bauchspeck" },
+      { "q": "400 g", "name": "braune Champignons", "note": "halbiert" },
+      { "q": "60 g", "name": "Butter" },
+      { "q": "3", "name": "Knoblauchzehen", "note": "fein gehackt" },
+      { "q": "2 EL", "name": "Tomatenmark" },
+      { "q": "60 g", "name": "Mehl", "note": "(Type 405)" },
+      { "q": "750 ml", "name": "Rinderfond", "note": "möglichst salzarm" }
+    ]},
+    { "group": "Zum Servieren", "items": [
+      { "q": "2 EL", "name": "Petersilie", "note": "gehackt", "bring": "1 Bund Petersilie" }
+    ]}
+  ],
+  "steps": [
+    { "icon": "marinate", "title": "Am Vortag marinieren.", "text": "Hähnchen, Schalotten, Lorbeer und Thymian in einer Glas- oder Keramikschüssel mit Wein bedecken. [12–24 Std.] in den Kühlschrank." },
+    { "icon": "dry", "title": "Abgießen und trocken tupfen.", "text": "Wein und Kräuter aufheben, Hähnchen und Schalotten trennen. Hähnchen sehr gut trocken tupfen, sonst bräunt es nicht." },
+    { "icon": "simmer", "title": "Wein auf die Hälfte einkochen.", "text": "Sprudelnd kochen, [10–15 Min.], Schaum abschöpfen. Parallel: Ofen auf 180 °C Ober-/Unterhitze (160 °C Umluft), Hähnchen salzen und pfeffern." },
+    { "icon": "sear", "title": "Hähnchen anbraten, mittelhohe Hitze.", "text": "Im ofenfesten Bräter (ca. 26 cm) in Öl: Oberkeulen auf der Hautseite [2–3 Min.] bis tief goldbraun, [1 Min.] Rückseite. Unterkeulen rundum [ca. 5 Min.] Herausnehmen." },
+    { "icon": "sear", "title": "Speck, Pilze, Schalotten getrennt bräunen.", "text": "Nacheinander: Speck [3 Min.], Champignons [5 Min.], Schalotten [5 Min.], jeweils bis goldbraun. Verbranntes am Boden abkratzen, das macht die Soße bitter." },
+    { "icon": "stir", "title": "Mehlschwitze anschwitzen.", "text": "Butter schmelzen. Knoblauch [1 Min.], Tomatenmark [2 Min.], Mehl [2 Min.], dabei rühren." },
+    { "icon": "pour", "title": "Ablöschen.", "text": "Fond langsam unter ständigem Rühren angießen, bis alles glatt ist. Dann den eingekochten Wein einrühren." },
+    { "icon": "oven", "title": "Im Ofen schmoren.", "text": "Alles zurück in den Topf, Kräuter dazu, aufkochen. Zugedeckt [45 Min.] in den Ofen. Fertig, wenn das Fleisch sehr zart ist und sich leicht vom Knochen löst (Keule mind. 85 °C Kerntemperatur)." },
+    { "icon": "taste", "title": "Soße abschmecken.", "text": "Mit Salz abschmecken. Zu dünn? Offen bei schwacher Hitze einköcheln, aber etwas dünner lassen, sie dickt beim Stehen nach." },
+    { "icon": "serve", "title": "Servieren.", "text": "Mit Petersilie bestreuen, mit Kartoffelpüree oder Bandnudeln servieren." }
+  ],
+  "side": "Kartoffelpüree oder breite Bandnudeln, dazu Baguette zum Auftunken.",
+  "drink": "Ein trockener Spätburgunder, gern derselbe wie im Topf, z. B. aus Württemberg oder Baden.",
+  "notes": ["Beim Schmoren verkocht viel, aber nicht der ganze Alkohol. Für Kinder selbst abwägen."],
+  "source": { "title": "Coq au Vin", "by": "RecipeTin Eats", "url": "https://www.recipetineats.com/coq-au-vin/" },
+  "video": { "youtube": "hJswLfXL_GA", "name": "Coq au Vin" }
+}
