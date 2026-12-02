@@ -1,0 +1,218 @@
+{
+  "name": "Hähnchen-Fricassée nach Fallow",
+  "short": "Hähnchen mit knuspriger Haut in Champignon-Sahnesoße, mit Eigelb gebunden.",
+  "lead": "Hähnchen am Knochen in seidiger Pilz-Sahnesoße, gebunden mit Eigelb statt Mehl. Zum Schluss wird die Haut unter dem Grill wieder knusprig.",
+  "description": "Hähnchen-Fricassée mit Champignons, Steinpilzfond, Sahne und Eigelb-Bindung, die Haut zum Schluss mit brauner Butter knusprig gegrillt. Nach Fallow (Like a Chef), angepasst.",
+  "added": "2026-12-02",
+  "icon": "pot",
+  "photo": {
+    "src": "assets/photos/huehnerfrikassee-fallow.jpg",
+    "alt": "Hähnchenteile mit goldbrauner Haut in heller Pilz-Sahnesoße, mit Petersilie und einer halben Zitrone",
+    "credit": "Fallow (Vorschaubild zum Video)",
+    "href": "https://www.youtube.com/watch?v=x4ecsmjZo-w"
+  },
+  "servings": 4,
+  "time": {
+    "prep": 30,
+    "cook": 75,
+    "active": 70
+  },
+  "category": "Hauptgericht",
+  "cuisine": "Französisch",
+  "tags": [
+    "Geflügel",
+    "Schmorgericht",
+    "Gäste",
+    "Wochenende"
+  ],
+  "nutrition": {
+    "calories": 720,
+    "protein": 48
+  },
+  "ingredients": [
+    {
+      "group": "Hähnchen",
+      "items": [
+        {
+          "q": "1",
+          "name": "ganzes Hähnchen",
+          "note": "ca. 1,6 kg, in 8 Teilen, mit Karkasse (Metzger fragen)",
+          "bring": "1 Hähnchen"
+        },
+        {
+          "q": "3 EL",
+          "name": "Olivenöl"
+        },
+        {
+          "name": "Salz, Pfeffer, Flockensalz",
+          "bring": [
+            "Salz",
+            "Pfeffer"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Fond",
+      "items": [
+        {
+          "q": "800 ml",
+          "name": "Hühnerfond"
+        },
+        {
+          "q": "20 g",
+          "name": "getrocknete Steinpilze"
+        },
+        {
+          "q": "2",
+          "name": "Knoblauchzehen",
+          "bring": "Knoblauch"
+        },
+        {
+          "q": "1",
+          "name": "Lorbeerblatt"
+        },
+        {
+          "q": "3 Zweige",
+          "name": "Thymian",
+          "bring": "1 Bund Thymian"
+        }
+      ]
+    },
+    {
+      "group": "Soße",
+      "items": [
+        {
+          "q": "4",
+          "name": "Eschalotten",
+          "note": "fein geschnitten, Schalen aufheben",
+          "bring": "4 Eschalotten"
+        },
+        {
+          "q": "200 g",
+          "name": "weiße Champignons",
+          "note": "Stiele für den Fond"
+        },
+        {
+          "q": "25 g",
+          "name": "Butter",
+          "bring": "Butter"
+        },
+        {
+          "q": "120 ml",
+          "name": "trockener Weißwein"
+        },
+        {
+          "q": "150 ml",
+          "name": "Sahne",
+          "note": "am besten Crème double",
+          "bring": "200 g Crème double"
+        },
+        {
+          "q": "2",
+          "name": "Eigelb",
+          "bring": "Eier"
+        },
+        {
+          "q": "2 TL",
+          "name": "Dijon-Senf",
+          "note": "ca. 10 g"
+        },
+        {
+          "q": "½",
+          "name": "Zitrone",
+          "note": "Saft, plus Spalten",
+          "bring": "1 Zitrone"
+        }
+      ]
+    },
+    {
+      "group": "Zum Schluss",
+      "items": [
+        {
+          "q": "100 g",
+          "name": "Butter",
+          "note": "für braune Butter",
+          "bring": false
+        },
+        {
+          "q": "1 Handvoll",
+          "name": "Petersilie",
+          "note": "gehackt",
+          "bring": "1 Bund glatte Petersilie"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "icon": "cut",
+      "title": "Zerlegen und trocknen.",
+      "text": "Hähnchen in 8 Teile, Karkasse und Flügelspitzen grob hacken. Haut mit Küchenpapier ganz trocken tupfen."
+    },
+    {
+      "icon": "sear",
+      "title": "Fond ansetzen, mittlere Hitze.",
+      "text": "Karkasse in einem Topf mit etwas Öl rundum tief goldbraun rösten, [ca. 10 Min.] Schalottenschalen und Pilzstiele kurz mitrösten, [2 Min.]"
+    },
+    {
+      "icon": "simmer",
+      "title": "Fond ziehen lassen.",
+      "text": "Hühnerfond, Steinpilze, Lorbeer, Thymian und Knoblauch dazu, sanft köcheln, [10–15 Min.] Abseihen. Parallel: Schalotten fein schneiden, Pilzköpfe sechsteln oder achteln."
+    },
+    {
+      "icon": "sear",
+      "title": "Hähnchen anbraten, mittelhohe Hitze.",
+      "text": "2 EL Öl in eine breite Schmorpfanne, Haut salzen, Hautseite nach unten einlegen und mit einem schweren Topf beschweren. [ca. 5 Min.] bis tief goldbraun, dann [1 Min.] auf der Fleischseite. In zwei Runden, herausnehmen."
+    },
+    {
+      "icon": "stir",
+      "title": "Schalotten und Pilze, mittlere Hitze.",
+      "text": "25 g Butter und Schalotten in die Pfanne, weich dünsten und dabei den Bratsatz loskratzen, [5 Min.] Hitze hoch, Pilze braten, bis ihr Wasser verdampft ist und sie hellgolden sind, [5 Min.]"
+    },
+    {
+      "icon": "pour",
+      "title": "Mit Wein ablöschen.",
+      "text": "Wein angießen, Bratsatz lösen und auf ein Drittel einkochen, [3 Min.]"
+    },
+    {
+      "icon": "simmer",
+      "title": "Sanft schmoren, mittelniedrige Hitze.",
+      "text": "Hähnchen Haut nach oben in einer Lage einlegen, Fond bis knapp unter die Haut, Backpapier als Deckel. Leise köcheln, [ca. 20 Min.] bis die Brust innen 74 °C hat. Parallel: Sahne bei kleiner Hitze um ein Drittel einkochen, [ca. 10 Min.]"
+    },
+    {
+      "icon": "oven",
+      "title": "Haut knusprig grillen.",
+      "text": "Hähnchen auf ein Blech, Ofengrill auf höchste Stufe. 100 g Butter aufschäumen, bis sie haselnussbraun ist und nussig riecht. Haut damit bepinseln, auf oberer Schiene grillen, [3–5 Min.] bis knusprig."
+    },
+    {
+      "icon": "stir",
+      "title": "Soße einkochen.",
+      "text": "Eingekochte Sahne in die Pfanne, kräftig köcheln, bis die Soße den Löffelrücken überzieht, [ca. 5 Min.] Vom Herd nehmen, kurz abkühlen lassen."
+    },
+    {
+      "icon": "mix",
+      "title": "Mit Eigelb binden.",
+      "text": "Eigelb, Senf und Zitronensaft verquirlen, ein paar Löffel heiße Soße einrühren, dann zurück in die Pfanne. Bei kleiner Hitze rühren, bis die Soße dampft, aber nie kocht (max. 75 °C), sonst gerinnt sie."
+    },
+    {
+      "icon": "serve",
+      "title": "Anrichten.",
+      "text": "Hähnchen in die Soße setzen, Haut bleibt oben. Mit der Butter vom Blech beträufeln, mit Pfeffer und Zitrone abschmecken. Petersilie drüber, Flockensalz auf die Haut, Zitronenspalte dazu."
+    }
+  ],
+  "side": "Butterreis oder breite Bandnudeln, dazu ein grüner Salat. Baguette für die Soße.",
+  "drink": "Ein trockener Weißburgunder oder Chardonnay aus Baden oder der Pfalz, gern derselbe wie in der Soße.",
+  "notes": [
+    "Fallow nimmt das Hähnchen bei 70 °C heraus; für die Familie lieber 74 °C messen. Der Wein kocht weitgehend ein; ohne Wein: etwas mehr Fond und Zitrone."
+  ],
+  "source": {
+    "title": "Chicken Fricassée",
+    "by": "Fallow (Like a Chef)",
+    "url": "https://fallowchefs.substack.com/p/chicken-fricassee"
+  },
+  "video": {
+    "youtube": "x4ecsmjZo-w",
+    "name": "Probably the Best Chicken Dish in the World"
+  }
+}

@@ -124,6 +124,7 @@ function recipePage(slug, r) {
   if (r.nutrition) ld.nutrition = { '@type': 'NutritionInformation', calories: `${r.nutrition.calories} kcal`, ...(r.nutrition.protein && { proteinContent: `${r.nutrition.protein} g` }) };
   if (r.video) ld.video = { '@type': 'VideoObject', name: r.video.name, description: 'Video zum Originalrezept', contentUrl: `https://www.youtube.com/watch?v=${r.video.youtube}`, embedUrl: `https://www.youtube.com/embed/${r.video.youtube}`, thumbnailUrl: `https://i.ytimg.com/vi/${r.video.youtube}/hqdefault.jpg`, uploadDate: r.video.uploadDate };
   if (ld.video && !ld.video.uploadDate) delete ld.video.uploadDate;
+  if (r.photo) ld.image = SITE + r.photo.src;
 
   const item = it => {
     const p = it.q && parseQ(it.q);
@@ -147,7 +148,7 @@ ${sprite(icn)}
 ${masthead('../')}
 <main class="wrap">
 <a class="back" href="../">Alle Rezepte</a>
-<header class="hero">
+${r.photo ? `<figure class="photo no-print"><img src="../${esc(r.photo.src)}" alt="${esc(r.photo.alt)}" width="1200" height="${r.photo.h || 675}" decoding="async"><figcaption>Foto: ${r.photo.href ? `<a href="${esc(r.photo.href)}">${esc(r.photo.credit)}</a>` : esc(r.photo.credit)}</figcaption></figure>\n` : ''}<header class="hero">
 ${ill(r.icon, 'hero-ill')}
 <div>
 <h1>${esc(r.name)}</h1>

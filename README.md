@@ -63,6 +63,7 @@ The generated `index.html` files are committed, because GitHub Pages serves `mai
   "drink": "Trockener Spätburgunder.",   // optional
   "notes": ["Small print under the recipe."],  // optional
   "source": { "title": "Coq au Vin", "by": "RecipeTin Eats", "url": "https://…", "remark": "Original für 6 Portionen" },
+  "photo": { "src": "assets/photos/<slug>.jpg", "alt": "…", "credit": "Wer das Foto gemacht hat", "href": "https://…" },  // optional hero photo, 1200 px wide, 16:9
   "video": { "youtube": "hJswLfXL_GA", "name": "Coq au Vin" }   // optional, loads only when opened
 }
 ```
@@ -71,7 +72,7 @@ Rules:
 - **Quantities** (`q`): number first, then unit: `350 g`, `2 EL`, `1 Bund`, `ca. 1 l`, `3–4 Zweige`, `je 1 TL`, `½ Bund`. They scale with the servings.
 - **Bring line**: by default `q + name` (e.g. `800 g Süßkartoffeln`), German supermarket names. Use `"bring"` when the shopping item differs (a string, a list, or `false` to leave it out).
 - **Steps**: start with the action and the heat or doneness cue. `[ … ]` marks a time; times up to 6 hours become tappable timers.
-- **Illustrations**: drawn SVGs only, never photos copied from the source. Step icons: `cut marinate fridge dry simmer oven sear stir pour serve mix taste`. Dish icons: `pasta bowl pot`. New ones go into `assets/icons.svg` (64×64, classes `i-o` line, `i-s` fill, `i-a` accent).
+- **Illustrations**: drawn SVGs only. A hero `photo` is optional and only when we chose it on purpose; always credit it. Step icons: `cut marinate fridge dry simmer oven sear stir pour serve mix taste`. Dish icons: `pasta bowl pot`. New ones go into `assets/icons.svg` (64×64, classes `i-o` line, `i-s` fill, `i-a` accent).
 - **Source**: always credit with a link.
 - No caraway (Kümmel); the build refuses it. Cumin (Kreuzkümmel) is fine.
 
