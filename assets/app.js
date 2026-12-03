@@ -67,6 +67,8 @@
       out.textContent = n;
       var k = n / base;
       qtys.forEach(function (q) {
+        if (!q.dataset.o) q.dataset.o = q.textContent;
+        if (k === 1) { q.textContent = q.dataset.o; return; }
         var d = q.dataset, a = +d.a * k, s = d.pre + num(a, d.unit);
         if (d.b) s += '–' + num(+d.b * k, d.unit);
         q.textContent = s + (d.unit ? ' ' + d.unit : '');

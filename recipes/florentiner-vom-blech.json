@@ -1,0 +1,54 @@
+{
+  "name": "Florentiner vom Blech",
+  "short": "Mürbeteig, Zwetschge, knusprige Mandel-Karamell-Schicht und Schokolade. Nichts ausstechen.",
+  "lead": "Ein Blech, rund 70 Stück: buttriger Mürbeteig, ein Hauch Zwetschge, darüber Mandeln in Honigkaramell, zum Schluss Zartbitterschokolade. Ideal für die Weihnachtsdose.",
+  "description": "Florentiner vom Blech mit Mürbeteigboden, Zwetschgenmarmelade, Mandel-Honig-Karamell und Zartbitterschokolade, für ein Backblech 30 × 40 cm. Nach einem Instagram-Rezept, angepasst.",
+  "added": "2026-12-03",
+  "icon": "tray",
+  "servings": 1,
+  "yield": { "one": "Blech", "many": "Bleche", "note": "ca. 70 Stück" },
+  "time": { "prep": 30, "cook": 40, "active": 50, "extra": "+ 30 Min. Teig kühlen" },
+  "category": "Gebäck",
+  "cuisine": "Deutsch",
+  "tags": ["Weihnachten", "Plätzchen", "Vom Blech", "Am Vortag"],
+  "early": "Teig muss 30 Min. kühlen. Danach braucht das Blech 1–2 Std. zum Auskühlen und die Schokolade noch einmal ca. 1 Std. zum Festwerden. Am besten am Vortag oder vormittags backen.",
+  "ingredients": [
+    { "group": "Mürbeteig", "items": [
+      { "q": "200 g", "name": "kalte Butter", "note": "in Würfeln", "bring": "275 g Butter" },
+      { "q": "100 g", "name": "Puderzucker" },
+      { "q": "400 g", "name": "Mehl", "note": "Type 405" },
+      { "q": "2", "name": "Eigelb", "bring": "2 Eier" },
+      { "q": "1 Prise", "name": "Salz", "bring": "Salz" }
+    ]},
+    { "group": "Mandel-Karamell", "items": [
+      { "q": "75 g", "name": "Butter", "bring": false },
+      { "q": "200 g", "name": "Zucker" },
+      { "q": "80 g", "name": "Honig", "note": "flüssig, mild" },
+      { "q": "125 ml", "name": "Sahne", "bring": "200 g Schlagsahne" },
+      { "q": "1 Päckchen", "name": "Vanillezucker" },
+      { "q": "400 g", "name": "Mandelblättchen" }
+    ]},
+    { "group": "Außerdem", "items": [
+      { "q": "100 g", "name": "Zwetschgenmarmelade", "note": "oder Pflaumenmus", "bring": "1 Glas Pflaumenmus" },
+      { "q": "400 g", "name": "Zartbitterschokolade", "note": "zum halb Eintauchen reichen 250 g" }
+    ]}
+  ],
+  "steps": [
+    { "icon": "mix", "title": "Mürbeteig kneten, dann kühlen.", "text": "Kalte Butter, Mehl, Puderzucker, Eigelb und Salz rasch zu einem glatten Teig verkneten, nicht lange, sonst wird er zäh. Flach drücken, in Folie, [30 Min.] in den Kühlschrank." },
+    { "icon": "roll", "title": "Ausrollen, 180 °C Ober-/Unterhitze vorheizen.", "text": "Blech mit Backpapier auslegen. Teig darauf ausrollen oder mit den Fingern gleichmäßig bis in die Ecken drücken, ca. 5 mm dick. Mit einer Gabel dicht einstechen." },
+    { "icon": "oven", "title": "Boden vorbacken, mittlere Schiene.", "text": "[15–17 Min.] bis der Boden fest und hell goldgelb ist, nur die Ränder leicht gebräunt. Nicht dunkler, er backt gleich noch einmal." },
+    { "icon": "simmer", "title": "Karamell kochen, mittlere Hitze.", "text": "Parallel: Butter, Zucker, Honig, Sahne und Vanillezucker aufkochen, dann leise köcheln, [ca. 10 Min.] Gelegentlich rühren. Fertig, wenn die Masse hellblond ist und große, langsame Blasen wirft (ca. 112–115 °C). Nicht bräunen, die Farbe kommt im Ofen." },
+    { "icon": "stir", "title": "Mandeln unterheben.", "text": "Topf vom Herd, Mandelblättchen vorsichtig unterheben, bis alle glänzen. Sofort weiterarbeiten, die Masse wird beim Abkühlen zäh." },
+    { "icon": "spread", "title": "Zwetschge und Mandeln verteilen.", "text": "Marmelade dünn auf den heißen Boden streichen. Mandelmasse in Klecksen darauf geben und mit einem nassen Löffelrücken gleichmäßig bis an die Ränder verteilen." },
+    { "icon": "oven", "title": "Fertig backen, 180 °C.", "text": "[17–20 Min.] bis die Mandeln tief goldbraun sind und das Karamell überall gleichmäßig blubbert. Ab Min. 15 dabeibleiben: Die Ränder werden schnell zu dunkel und bitter." },
+    { "icon": "cut", "title": "Lauwarm schneiden, dann auskühlen.", "text": "[10–15 Min.] abkühlen lassen, mit dem Backpapier aufs Brett ziehen. Mit großem, scharfem Messer in ca. 4 × 4 cm Stücke drücken, nicht sägen. Dann vollständig auskühlen, [1–2 Std.]" },
+    { "icon": "pour", "title": "Schokolade schmelzen, Wasserbad.", "text": "⅔ der Schokolade bei kleiner Hitze schmelzen (max. 45 °C), restliches Drittel fein gehackt einrühren, bis alles glatt und lippenwarm ist (31–32 °C). So glänzt sie und wird nicht grau." },
+    { "icon": "serve", "title": "Eintauchen und fest werden lassen.", "text": "Jedes Stück zur Hälfte eintauchen oder Schokolade in Streifen darüberziehen. Auf Backpapier fest werden lassen, [ca. 1 Std.] kühl, aber nicht im Kühlschrank." }
+  ],
+  "drink": "Ein Espresso oder ein trockener Amontillado-Sherry, beides fängt das Karamell gut ab. Zur Feier ein Winzersekt brut nature.",
+  "notes": [
+    "Schneiden: Ganz kalt bricht das Karamell und splittert. Lauwarm schneiden; wer es streng nach Original macht (ganz auskühlen), ein Messer in heißes Wasser tauchen und abtrocknen.",
+    "Aufbewahren: in einer Blechdose, Lagen mit Backpapier trennen, kühl und trocken ca. 3 Wochen. Nicht mit weichen Plätzchen zusammen lagern, sonst werden sie zäh."
+  ],
+  "source": { "title": "Florentiner vom Blech", "by": "Instagram", "url": "https://www.instagram.com/p/Dfw_F7ho5hH/", "remark": "Mengen wie im Original, Schritte ergänzt" }
+}

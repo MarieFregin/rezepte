@@ -108,7 +108,12 @@ ${extra}</head>`;
 const masthead = depth => `<header class="mast"><a class="brand" href="${depth || './'}">${SITE_NAME}</a></header>`;
 
 // ---------- recipe page ----------
+// What the servings stepper counts: portions by default, or e.g. trays via "yield": { "one": "Blech", "many": "Bleche", "note": "ca. 60 Stück" }.
+const unitOf = r => r.yield
+  ? { one: r.yield.one, many: r.yield.many, less: `Ein ${r.yield.one} weniger`, more: `Ein ${r.yield.one} mehr` }
+  : { one: 'Portion', many: 'Portionen', less: 'Eine Portion weniger', more: 'Eine Portion mehr' };
 function recipePage(slug, r) {
+  const y = unitOf(r);
   const url = `${SITE}${slug}/`;
   const total = r.time.prep + r.time.cook;
   const tags = autoTags(r);
@@ -116,7 +121,7 @@ function recipePage(slug, r) {
     '@context': 'https://schema.org', '@type': 'Recipe', url, name: r.name, description: r.description,
     author: { '@type': 'Organization', name: SITE_NAME }, datePublished: r.added,
     isBasedOn: r.source.url,
-    recipeYield: String(r.servings), prepTime: iso(r.time.prep), cookTime: iso(r.time.cook), totalTime: iso(total),
+    recipeYield: r.yield ? `${r.servings} ${r.servings === 1 ? y.one : y.many}${r.yield.note ? ` (${r.yield.note})` : ''}` : String(r.servings), prepTime: iso(r.time.prep), cookTime: iso(r.time.cook), totalTime: iso(total),
     recipeCategory: r.category, recipeCuisine: r.cuisine, keywords: tags.join(', '),
     recipeIngredient: r.ingredients.flatMap(g => g.items.flatMap(bringLines)),
     recipeInstructions: r.steps.map(s => ({ '@type': 'HowToStep', text: `${s.title} ${stepPlain(s.text)}` })),
@@ -157,7 +162,7 @@ ${ill(r.icon, 'hero-ill')}
 </div>
 </header>
 <div class="facts">
-<div class="fact servings"><span class="k">Portionen</span><span class="stepper"><button type="button" class="dec" aria-label="Eine Portion weniger">−</button><output id="servings" data-base="${r.servings}">${r.servings}</output><button type="button" class="inc" aria-label="Eine Portion mehr">+</button></span></div>
+<div class="fact servings"><span class="k">${esc(y.many)}</span><span class="stepper"><button type="button" class="dec" aria-label="${esc(y.less)}">−</button><output id="servings" data-base="${r.servings}">${r.servings}</output><button type="button" class="inc" aria-label="${esc(y.more)}">+</button></span></div>
 ${facts}
 </div>
 <div class="actions">
@@ -168,7 +173,7 @@ ${facts}
 ${r.early ? `<p class="early"><strong>Früh anfangen.</strong> ${esc(r.early)}</p>\n` : ''}<div class="grid">
 <section class="ingredients" aria-labelledby="h-ing">
 <h2 id="h-ing">Zutaten</h2>
-<p class="scaled-note" hidden>Mengen für <span class="sn"></span> Portionen umgerechnet. Angaben in den Schritten gelten für ${r.servings}.</p>
+<p class="scaled-note" hidden>Mengen für <span class="sn"></span> ${esc(y.many)} umgerechnet. Angaben in den Schritten gelten für ${r.servings}.</p>
 ${r.ingredients.map(g => `${g.group ? `<h3>${esc(g.group)}</h3>\n` : ''}<ul class="check">\n${g.items.map(item).join('\n')}\n</ul>`).join('\n')}
 </section>
 <section class="method" aria-labelledby="h-steps">
@@ -208,7 +213,7 @@ function homePage(list) {
     const search = [r.name, r.short, r.cuisine, ...t, ...r.ingredients.flatMap(g => g.items.map(i => i.name))].join(' ').toLowerCase();
     const total = r.time.prep + r.time.cook;
     return `<li data-tags="${esc(t.join('|'))}" data-search="${esc(search)}">
-<a href="${slug}/">${ill(r.icon, 'card-ill')}<span class="ct"><strong>${esc(r.name)}</strong><span class="cs">${esc(r.short)}</span><span class="cm"><span>${fmtMin(total)}</span>${r.time.extra ? `<span>${esc(r.time.extra.replace(/^\+\s*/, ''))}</span>` : ''}<span>${r.servings} Portionen</span></span></span></a>
+<a href="${slug}/">${ill(r.icon, 'card-ill')}<span class="ct"><strong>${esc(r.name)}</strong><span class="cs">${esc(r.short)}</span><span class="cm"><span>${fmtMin(total)}</span>${r.time.extra ? `<span>${esc(r.time.extra.replace(/^\+\s*/, ''))}</span>` : ''}<span>${r.servings} ${esc(r.servings === 1 ? unitOf(r).one : unitOf(r).many)}${r.yield && r.yield.note ? `, ${esc(r.yield.note)}` : ''}</span></span></span></a>
 </li>`;
   }).join('\n');
   return `${head({ title: `${SITE_NAME} – unsere Familienrezepte`, desc: 'Unsere Familienrezepte, phone-tauglich zum Kochen, zum Ausdrucken und mit einem Tipp in die Bring!-Einkaufsliste.', url: SITE, depth: '' })}
