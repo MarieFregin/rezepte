@@ -42,6 +42,7 @@ The generated `index.html` files are committed, because GitHub Pages serves `mai
   "added": "2026-11-30",                 // newest recipes come first on the home page
   "icon": "pot",                         // dish illustration, see icons below
   "servings": 4,
+  "yield": { "one": "Blech", "many": "Bleche", "note": "ca. 70 Stück" },  // optional: count trays etc. instead of portions
   "time": { "prep": 20, "cook": 90, "active": 50, "extra": "+ über Nacht marinieren" },  // minutes; extra optional
   "category": "Hauptgericht",
   "cuisine": "Französisch",
@@ -72,7 +73,7 @@ Rules:
 - **Quantities** (`q`): number first, then unit: `350 g`, `2 EL`, `1 Bund`, `ca. 1 l`, `3–4 Zweige`, `je 1 TL`, `½ Bund`. They scale with the servings.
 - **Bring line**: by default `q + name` (e.g. `800 g Süßkartoffeln`), German supermarket names. Use `"bring"` when the shopping item differs (a string, a list, or `false` to leave it out).
 - **Steps**: start with the action and the heat or doneness cue. `[ … ]` marks a time; times up to 6 hours become tappable timers.
-- **Illustrations**: drawn SVGs only. A hero `photo` is optional and only when we chose it on purpose; always credit it. Step icons: `cut marinate fridge dry simmer oven sear stir pour serve mix taste`. Dish icons: `pasta bowl pot`. New ones go into `assets/icons.svg` (64×64, classes `i-o` line, `i-s` fill, `i-a` accent).
+- **Illustrations**: drawn SVGs only. A hero `photo` is optional and only when we chose it on purpose; always credit it. Step icons: `cut marinate fridge dry simmer oven sear stir pour serve mix taste roll spread`. Dish icons: `pasta bowl pot tray`. New ones go into `assets/icons.svg` (64×64, classes `i-o` line, `i-s` fill, `i-a` accent).
 - **Source**: always credit with a link.
 - No caraway (Kümmel); the build refuses it. Cumin (Kreuzkümmel) is fine.
 
