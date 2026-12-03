@@ -5,6 +5,7 @@
   "description": "Florentiner vom Blech mit Mürbeteigboden, Zwetschgenmarmelade, Mandel-Honig-Karamell und Zartbitterschokolade, für ein Backblech 30 × 40 cm. Nach einem Instagram-Rezept, angepasst.",
   "added": "2026-12-03",
   "icon": "tray",
+  "photo": { "src": "assets/photos/florentiner-vom-blech.jpg", "h": 795, "alt": "Ein Florentiner-Stück mit Mandel-Karamell und Schokoladenhaube in der Hand, weitere Stücke im Hintergrund", "credit": "Instagram-Beitrag des Originalrezepts", "href": "https://www.instagram.com/p/Dfw_F7ho5hH/" },
   "servings": 1,
   "yield": { "one": "Blech", "many": "Bleche", "note": "ca. 70 Stück" },
   "time": { "prep": 30, "cook": 40, "active": 50, "extra": "+ 30 Min. Teig kühlen" },
