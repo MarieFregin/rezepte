@@ -4,7 +4,7 @@
 //   node tools/check.mjs            -> report
 //   node tools/check.mjs --shots    -> also writes phone/print screenshots to .shots/
 import { createRequire } from 'node:module';
-import { readdirSync, mkdirSync } from 'node:fs';
+import { readdirSync, mkdirSync, readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 const require = createRequire(import.meta.url);
@@ -29,7 +29,8 @@ for (const slug of ['', ...slugs]) {
     if (shots) { await p.emulateMedia({ media: 'print' }); await p.setViewportSize({ width: 794, height: 1123 }); await p.screenshot({ path: join(ROOT, '.shots', slug + '-print.png'), fullPage: true }); }
     ld = await p.evaluate(() => { const d = JSON.parse(document.querySelector('script[type="application/ld+json"]').textContent); return d['@type'] === 'Recipe' && d.recipeIngredient.length ? d.recipeIngredient.length + ' Zutaten' : 'FEHLT'; });
   }
-  const ok = !errs.length && !overflow && (pages === '-' || pages === 1) && ld !== 'FEHLT';
+  const maxPages = slug ? (JSON.parse(readFileSync(join(ROOT, 'recipes', slug + '.json'), 'utf8')).printPages || 1) : 1;
+  const ok = !errs.length && !overflow && (pages === '-' || pages <= maxPages) && ld !== 'FEHLT';
   if (!ok) bad++;
   console.log(`${ok ? 'ok  ' : 'FAIL'} ${slug || '(Startseite)'}  A4-Seiten: ${pages}  Bring: ${ld}${overflow ? '  zu breit fürs Handy' : ''}${errs.length ? '  JS-Fehler: ' + errs.join('; ') : ''}`);
   await p.close();

@@ -1,0 +1,100 @@
+{
+  "name": "Doro Wat",
+  "short": "Äthiopisches Hähnchen, geschmort in Berbere-Paste und Gewürzbutter, mit Ayib-Dip.",
+  "lead": "Hähnchenteile, langsam geschmort in einer dicken, rot-würzigen Soße aus Berbere-Paste und Niter Kebbeh (äthiopische Gewürzbutter). Beides machst du selbst, dazu ein frischer Kräuter-Joghurt-Dip.",
+  "description": "Äthiopisches Doro Wat: Hähnchen in Berbere-Paprika-Paste und Niter Kebbeh geschmort, mit Ayib-Dip aus Hüttenkäse, Joghurt und Kräutern. Nach Portia Mbau, The Africa Cookbook.",
+  "added": "2026-12-05",
+  "icon": "pot",
+  "servings": 6,
+  "printPages": 2,
+  "time": { "prep": 45, "cook": 120, "active": 75, "extra": "Berbere und Niter Kebbeh gern Tage vorher" },
+  "category": "Hauptgericht",
+  "cuisine": "Äthiopisch",
+  "tags": ["Geflügel", "Gäste", "Am Vortag", "Scharf"],
+  "early": "Niter Kebbeh (ca. 1 Std.) und Berbere (ca. 30 Min.) zuerst machen, gern Tage vorher: beides hält im Glas, Berbere im Kühlschrank. Mengen hier ergeben je etwa das Doppelte von dem, was das Doro Wat braucht; der Rest reicht fürs nächste Mal. Hähnchen ruht 30 Min. in Zitrone und Salz.",
+  "ingredients": [
+    { "group": "Niter Kebbeh (Gewürzbutter)", "items": [
+      { "q": "250 g", "name": "Butter", "note": "in kleinen Stücken" },
+      { "q": "½", "name": "Zwiebel", "note": "grob gehackt", "bring": false },
+      { "q": "2", "name": "Knoblauchzehen", "note": "fein gehackt", "bring": false },
+      { "q": "1 EL", "name": "Ingwer", "note": "frisch, gehackt", "bring": false },
+      { "q": "½ TL", "name": "Kurkuma", "bring": "Kurkuma" },
+      { "q": "1 Stück", "name": "Zimtstange", "note": "ca. 3 cm", "bring": "Zimtstangen" },
+      { "q": "1", "name": "Kardamomkapsel", "note": "angedrückt", "bring": "Kardamomkapseln" },
+      { "q": "1", "name": "Gewürznelke", "bring": "Gewürznelken" },
+      { "name": "Muskat", "note": "1 Prise, frisch gerieben", "bring": "Muskatnuss" }
+    ]},
+    { "group": "Berbere (Gewürzpaste)", "items": [
+      { "q": "1 TL", "name": "Ingwer, gemahlen", "bring": "Ingwerpulver" },
+      { "q": "½ TL", "name": "Kardamom, gemahlen", "bring": "Kardamom gemahlen" },
+      { "q": "½ TL", "name": "Koriander, gemahlen", "bring": "Koriander gemahlen" },
+      { "q": "¼ TL", "name": "Bockshornkleesamen", "note": "Asia-/Afro-Shop oder indisches Regal", "bring": "Bockshornkleesamen" },
+      { "q": "¼ TL", "name": "Muskat, gemahlen", "bring": false },
+      { "name": "Zimt und Piment, gemahlen", "note": "je 1 Prise", "bring": ["Zimt gemahlen", "Piment gemahlen"] },
+      { "q": "3", "name": "Knoblauchzehen", "note": "fein gehackt", "bring": false },
+      { "q": "½", "name": "große Zwiebel", "note": "fein gehackt", "bring": false },
+      { "q": "1 EL", "name": "Salz", "note": "½ + ½ EL", "bring": "Salz" },
+      { "q": "30 ml", "name": "trockener Rotwein", "bring": false },
+      { "q": "ca. 110 g", "name": "Paprikapulver edelsüß", "note": "250 ml", "bring": "120 g Paprikapulver edelsüß" },
+      { "q": "1 EL", "name": "Cayennepfeffer", "bring": "Cayennepfeffer" },
+      { "q": "¼ TL", "name": "schwarzer Pfeffer", "bring": "Pfeffer" },
+      { "q": "375 ml", "name": "Wasser", "bring": false },
+      { "q": "1 EL", "name": "Pflanzenöl", "note": "zum Abdecken", "bring": false }
+    ]},
+    { "group": "Doro Wat", "items": [
+      { "q": "1,5 kg", "name": "Hähnchenteile mit Knochen", "note": "Keulen, Brust, in Portionsstücken", "bring": "1,5 kg Hähnchenschenkel" },
+      { "q": "3 EL", "name": "Zitronensaft", "note": "1 Zitrone", "bring": "2 Bio-Zitronen" },
+      { "q": "2 TL", "name": "Salz", "bring": false },
+      { "q": "3", "name": "Zwiebeln", "note": "fein gehackt, ca. 500 ml", "bring": "4 Zwiebeln" },
+      { "q": "4 EL", "name": "Niter Kebbeh", "note": "von oben", "bring": false },
+      { "q": "4", "name": "Knoblauchzehen", "note": "fein gehackt", "bring": "1 Knolle Knoblauch" },
+      { "q": "1 Stück", "name": "Ingwer", "note": "4 cm, gehackt", "bring": "1 Stück Ingwer" },
+      { "q": "½ TL", "name": "Kardamom, gemahlen", "bring": false },
+      { "q": "2 TL", "name": "Muskat, gemahlen", "bring": false },
+      { "q": "125 ml", "name": "Berbere", "note": "von oben", "bring": false },
+      { "q": "1 EL", "name": "Paprikapulver edelsüß", "bring": false },
+      { "q": "125 ml", "name": "trockener Rotwein", "bring": "1 Flasche trockener Rotwein" },
+      { "q": "180 ml", "name": "Wasser", "bring": false }
+    ]},
+    { "group": "Ayib (Kräuter-Dip)", "items": [
+      { "q": "250 g", "name": "körniger Frischkäse", "note": "Hüttenkäse" },
+      { "q": "250 g", "name": "griechischer Joghurt", "note": "dicker Naturjoghurt" },
+      { "q": "je 1 TL", "name": "Oregano, Basilikum, Thymian", "note": "frisch, gehackt", "bring": ["Oregano frisch", "Basilikum frisch", "Thymian frisch"] },
+      { "q": "½ EL", "name": "Zitronenabrieb", "bring": false },
+      { "q": "½ EL", "name": "Orangenabrieb", "bring": "1 Bio-Orange" },
+      { "q": "2", "name": "Frühlingszwiebeln", "note": "gehackt" },
+      { "q": "½", "name": "kleine rote Zwiebel", "note": "gehackt", "bring": "1 rote Zwiebel" },
+      { "q": "½ Bund", "name": "Koriandergrün", "note": "gehackt", "bring": "1 Bund Koriander" },
+      { "q": "1 TL", "name": "Paprikapulver geräuchert", "bring": "Paprikapulver geräuchert" },
+      { "q": "2", "name": "Knoblauchzehen", "note": "gepresst", "bring": false },
+      { "name": "Salz, Pfeffer", "note": "½ TL / ¼ TL", "bring": false },
+      { "q": "1 TL", "name": "Honig" }
+    ]},
+    { "group": "Dazu", "items": [
+      { "q": "ca. 450 g", "name": "Basmatireis", "bring": "500 g Basmatireis" }
+    ]}
+  ],
+  "steps": [
+    { "icon": "simmer", "title": "Niter Kebbeh: Butter langsam schmelzen, mittlere Hitze.", "text": "Ohne zu bräunen. Dann aufkochen, bis die Oberfläche ganz voll Schaum ist, alle übrigen Zutaten einrühren. Kleinste Hitze, offen und ohne Rühren [45 Min.], bis der Bodensatz goldbraun und die Butter klar ist. Leicht abkühlen, komplett ins Glas." },
+    { "icon": "mix", "title": "Berbere: Gewürze rösten, niedrige Hitze, ca. 2 Min.", "text": "Ingwer, Kardamom, Koriander, Bockshornklee, Muskat, Zimt und Piment in beschichteter Pfanne unter Rühren [2 Min.] erwärmen, [5 Min.] abkühlen. Mit Knoblauch, Zwiebel, ½ EL Salz und Wein im Mixer glatt pürieren." },
+    { "icon": "stir", "title": "Berbere fertig: Paprika rösten, niedrige Hitze, bis es duftet.", "text": "Paprika, Cayenne, Pfeffer und ½ EL Salz in derselben Pfanne [2 Min.] rösten, ständig rühren. Wasser in 60-ml-Portionen einrühren, Gewürzpüree dazu, kräftig rühren, kleinste Hitze [10–15 Min.]. Abgekühlt ins Glas, mit Öl abdecken." },
+    { "icon": "marinate", "title": "Hähnchen trocken tupfen, mit Zitronensaft und Salz einreiben.", "text": "Abgedeckt [30 Min.] ruhen lassen." },
+    { "icon": "stir", "title": "Zwiebeln ohne Fett anschwitzen, niedrige Hitze, ca. 10 Min.", "text": "Im Schmortopf, bis sie weich und trocken sind, ohne Farbe. Niter Kebbeh einrühren; sobald es spritzt, Knoblauch, Ingwer, Kardamom und Muskat nacheinander einrühren." },
+    { "icon": "pour", "title": "Berbere und Paprika einrühren, 2 Min. köcheln.", "text": "Nach [2 Min.] Wein und Wasser angießen, aufkochen und bei mittlerer Hitze einkochen, bis eine dicke Soße entsteht (ca. [10 Min.])." },
+    { "icon": "simmer", "title": "Hähnchen schmoren, Deckel drauf, mittlere Hitze.", "text": "Ca. [40–45 Min.], ab und zu wenden, bis das Fleisch zart ist und sich vom Knochen löst (Keulen 80–85 °C Kerntemperatur). Wird die Soße zu dick, einen Schluck Wasser dazu." },
+    { "icon": "mix", "title": "Parallel: Ayib anrühren.", "text": "Alle Zutaten verrühren, [15 Min.] ziehen lassen. Hält im Kühlschrank bis zu 2 Wochen." },
+    { "icon": "serve", "title": "Anrichten.", "text": "Doro Wat mit Basmatireis und Ayib servieren." }
+  ],
+  "side": "Basmatireis und Ayib (beides oben); traditionell auch Injera-Fladenbrot aus dem Afro-Shop.",
+  "drink": "Trockener Lemberger, derselbe wie im Topf. Ohne Alkohol: kalter Hibiskustee.",
+  "notes": [
+    "Schärfe: Die Berbere ist kräftig, aber eher würzig als feurig. Für Kinder den Cayenne halbieren.",
+    "Abkürzung: Fertiges Berbere-Gewürz gibt es im Afro-Shop oder online; als Pulver brauchst du nur ca. 2–3 EL. Schmeckt anders als die Paste aus dem Buch, aber gut."
+  ],
+  "source": {
+    "title": "Ethiopian Doro Wat Chicken, Berbere, Niter Kebbeh und Ayib",
+    "by": "Portia Mbau, The Africa Cookbook",
+    "url": "https://lehmanns.de/shop/sachbuch-ratgeber/50712032-9781928429289-the-africa-cookbook",
+    "remark": "S. 63–66 und 144; Berbere halbe, Niter Kebbeh Viertel-Menge"
+  }
+}

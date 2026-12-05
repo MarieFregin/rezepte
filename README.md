@@ -42,6 +42,7 @@ The generated `index.html` files are committed, because GitHub Pages serves `mai
   "added": "2026-11-30",                 // newest recipes come first on the home page
   "icon": "pot",                         // dish illustration, see icons below
   "servings": 4,
+  "printPages": 2,                       // optional: allow more than one A4 page (only when Aron agreed)
   "yield": { "one": "Blech", "many": "Bleche", "note": "ca. 70 Stück" },  // optional: count trays etc. instead of portions
   "time": { "prep": 20, "cook": 90, "active": 50, "extra": "+ über Nacht marinieren" },  // minutes; extra optional
   "category": "Hauptgericht",
