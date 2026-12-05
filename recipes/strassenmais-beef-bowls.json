@@ -122,8 +122,26 @@
           "q": "½ Bund",
           "name": "Koriander",
           "bring": "1 Bund Koriander"
+        },
+        {
+          "q": "1",
+          "name": "rote Zwiebel",
+          "note": "schnell eingelegt: in feinen Ringen mit Limettensaft und Salz 15 Min. ziehen lassen"
+        },
+        {
+          "q": "½",
+          "name": "Jalapeño",
+          "note": "entkernt, fein gehackt, in den Mais",
+          "bring": "1 Jalapeño"
+        },
+        {
+          "q": "1 Prise",
+          "name": "Tajín",
+          "note": "oder Chiliflocken mit Limettenabrieb",
+          "bring": "Tajín"
         }
-      ]
+      ],
+      "optional": true
     }
   ],
   "steps": [

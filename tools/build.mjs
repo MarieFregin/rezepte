@@ -123,7 +123,7 @@ function recipePage(slug, r) {
     isBasedOn: r.source.url,
     recipeYield: r.yield ? `${r.servings} ${r.servings === 1 ? y.one : y.many}${r.yield.note ? ` (${r.yield.note})` : ''}` : String(r.servings), prepTime: iso(r.time.prep), cookTime: iso(r.time.cook), totalTime: iso(total),
     recipeCategory: r.category, recipeCuisine: r.cuisine, keywords: tags.join(', '),
-    recipeIngredient: r.ingredients.flatMap(g => g.items.flatMap(bringLines)),
+    recipeIngredient: r.ingredients.flatMap(g => g.items.flatMap(it => bringLines(it).map(l => (g.optional || it.optional) ? `${l} (optional)` : l))),
     recipeInstructions: r.steps.map(s => ({ '@type': 'HowToStep', text: `${s.title} ${stepPlain(s.text)}` })),
   };
   if (r.nutrition) ld.nutrition = { '@type': 'NutritionInformation', calories: `${r.nutrition.calories} kcal`, ...(r.nutrition.protein && { proteinContent: `${r.nutrition.protein} g` }) };
