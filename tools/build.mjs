@@ -74,7 +74,8 @@ function check(slug, r) {
   if (!/^[a-z0-9-]+$/.test(slug)) problems.push(`${slug}: Dateiname nur a-z, 0-9 und Bindestriche`);
   for (const id of [r.icon, ...r.steps.map(s => s.icon)]) if (!symbols[id]) problems.push(`${slug}: Icon "${id}" gibt es nicht in assets/icons.svg`);
   // Allergies: no onions of any kind, no sun-dried tomatoes.
-  const all = JSON.stringify(r).toLowerCase();
+  // Only ingredient names and shopping lines count, so a note like "statt Zwiebel" is fine.
+  const all = JSON.stringify(r.ingredients.flatMap(g => g.items.map(it => [it.name, it.bring]))).toLowerCase();
   if (/zwiebel|schalotte/.test(all)) problems.push(`${slug}: enthält Zwiebeln oder Schalotten (Allergie)`);
   if (/getrocknete\w* tomate|tomaten, getrocknet|soft-?tomate/.test(all)) problems.push(`${slug}: enthält getrocknete Tomaten (Allergie)`);
   for (const g of r.ingredients) for (const it of g.items) {
