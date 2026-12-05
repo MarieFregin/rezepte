@@ -1,53 +1,54 @@
 {
   "name": "Ragù alla Bolognese",
-  "short": "Zweierlei Hack, Tomate und Wein, stundenlang leise geköchelt.",
-  "lead": "Wie bei der Nonna in Bologna: Gemüse, zweierlei Hack, Tomate, ein Schluck Wein und Milch, dann Stunden leises Köcheln.",
-  "description": "Bolognese wie bei der Nonna: Soffritto, Schweine- und Rinderhack, Tomate, Wein und Milch, 4–5 Stunden geköchelt. Nach Vincenzo's Plate, angepasst.",
+  "short": "Rinderhack, Weißwein, Milch und Tomate, mindestens 2 Std. geköchelt.",
+  "lead": "Langsam in Butter gedünstetes Soffritto, kräftig angebratenes Rinderhack, Weißwein, Milch und Tomaten, dann lange leise köcheln.",
+  "description": "Bolognese mit langsam in Butter gedünstetem Soffritto, Rinderhack, Weißwein, Milch und Tomaten. Nach Die echte Sauce Bolognese von tillek (Chefkoch), mit Tipps von Vincenzo's Plate.",
   "added": "2026-12-01",
   "icon": "pasta",
+  "photo": { "src": "assets/photos/bolognese.jpg", "alt": "Spaghetti mit Bolognese, Parmesan und Basilikum in einem weißen Teller", "credit": "Symbolfoto" },
   "servings": 4,
-  "time": { "prep": 15, "cook": 300, "active": 45 },
+  "time": { "prep": 30, "cook": 120, "active": 30, "extra": "besser 4–5 Std. köcheln" },
   "category": "Hauptgericht",
   "cuisine": "Italienisch",
-  "tags": ["Pasta", "Rind", "Schwein", "Vorkochen", "Einfrieren", "Wochenende"],
-  "early": "Die Soße köchelt 4–5 Std., also gut 5½ Std. vor dem Essen loslegen. Unter 3 Std. wird das Fleisch spürbar weniger zart. Am Vortag gekocht schmeckt sie sogar besser, und Reste lassen sich portionsweise einfrieren.",
+  "tags": ["Pasta", "Rind", "Vorkochen", "Einfrieren", "Wochenende"],
+  "early": "Mindestens 2 Std. köcheln, ideal bis zu 5 Std. Also 2½ bis 5½ Std. vor dem Essen loslegen. Lässt sich gut am Vortag kochen und ca. 1 Std. vor dem Essen langsam aufwärmen.",
   "ingredients": [
     { "group": "Soffritto", "items": [
-      { "q": "1", "name": "Zwiebel", "note": "fein gewürfelt" },
-      { "q": "2", "name": "Karotten", "note": "fein gewürfelt" },
-      { "q": "2 Stangen", "name": "Staudensellerie", "note": "fein gewürfelt" },
-      { "q": "3 EL", "name": "Olivenöl", "note": "(nativ extra)" }
+      { "q": "85 g", "name": "Butter" },
+      { "q": "1 EL", "name": "Olivenöl" },
+      { "q": "2", "name": "Zwiebeln", "note": "(ca. 220 g), sehr fein gehackt" },
+      { "q": "2", "name": "Karotten", "note": "(ca. 180 g), sehr fein gehackt" },
+      { "q": "2 Stangen", "name": "Staudensellerie", "note": "(ca. 120 g), sehr fein gehackt" }
     ]},
-    { "group": "Ragù", "items": [
-      { "q": "350 g", "name": "Schweinehackfleisch" },
-      { "q": "300 g", "name": "Rinderhackfleisch", "note": "(im Original ein Teil Kalb; gemischtes Hack geht auch)" },
-      { "q": "150 ml", "name": "trockener Rotwein", "note": "z. B. Sangiovese" },
-      { "q": "700 g", "name": "passierte Tomaten", "note": "(1 Flasche)" },
-      { "q": "400 g", "name": "geschälte Tomaten", "note": "(1 Dose)" },
-      { "q": "100 g", "name": "Tomatenmark" },
-      { "q": "ca. 1 l", "name": "heißes Wasser", "note": "aus dem Wasserkocher", "bring": false },
-      { "q": "150 ml", "name": "Vollmilch" },
-      { "name": "Salz, Pfeffer", "bring": ["Salz", "Pfeffer"] }
+    { "group": "Sugo", "items": [
+      { "q": "650 g", "name": "Rinderhackfleisch" },
+      { "q": "100 ml", "name": "trockener Weißwein", "note": "(ein guter Schuss)" },
+      { "q": "300 ml", "name": "Vollmilch", "note": "(170–330 ml, je nach Soßenmenge)" },
+      { "q": "400 g", "name": "geschälte Tomaten", "note": "(1 Dose, gern San Marzano)" },
+      { "q": "2", "name": "Knoblauchzehen", "note": "in Scheiben" },
+      { "q": "2", "name": "getrocknete Chilischoten", "note": "(Peperoncini), zerstoßen" },
+      { "name": "Meersalz, schwarzer Pfeffer", "bring": ["Meersalz", "Pfeffer"] },
+      { "name": "Wasser oder milde Brühe", "note": "zum Nachgießen", "bring": false }
     ]},
     { "group": "Zum Servieren", "items": [
-      { "q": "400 g", "name": "Pappardelle", "note": "oder Tagliatelle (Eiernudeln)" },
-      { "q": "60 g", "name": "Parmigiano Reggiano", "note": "frisch gerieben" }
+      { "q": "400 g", "name": "Spaghetti", "note": "oder Tagliatelle" }
     ]}
   ],
   "steps": [
-    { "icon": "cut", "title": "Soffritto schneiden.", "text": "Zwiebel, Karotten und Sellerie in ca. 5 mm kleine Würfel." },
-    { "icon": "stir", "title": "Gemüse dünsten, mittlere Hitze.", "text": "Im großen, schweren Topf in Olivenöl: Zwiebel [ca. 5 Min.] bis glasig und leicht golden, dann Karotten und Sellerie [4–5 Min.] mit." },
-    { "icon": "pour", "title": "Halben Wein verkochen.", "text": "Hälfte angießen, bei schwacher Hitze einkochen, bis es nicht mehr nach Wein riecht." },
-    { "icon": "sear", "title": "Hack braten, mittelhohe Hitze.", "text": "Fein zerdrücken, nur Salz und Pfeffer. [10–15 Min.], bis alles gebräunt und die Flüssigkeit verdampft ist. Dann restlichen Wein angießen und wieder verkochen." },
-    { "icon": "simmer", "title": "Tomaten dazu, leise köcheln.", "text": "Passata, Tomatenmark und geschälte Tomaten rein, Tomaten zerdrücken. Passataflasche mit etwas Wasser ausspülen, dazu. Aufkochen, dann kleinste Stufe, offen [1,5 Std.]" },
-    { "icon": "pour", "title": "Heißes Wasser einrühren.", "text": "Ca. 600 ml, dann abschmecken." },
-    { "icon": "simmer", "title": "Weiter köcheln, offen.", "text": "Noch [2,5–3,5 Std.], nur einzelne Blasen, ab und zu rühren. Zu dick oder setzt an: Schluck heißes Wasser nach. Fertig, wenn sie dunkel ziegelrot ist, Fett am Rand glänzt und das Fleisch ganz zart ist." },
-    { "icon": "stir", "title": "Milch einrühren.", "text": "[5 Min.] weiter köcheln. Parallel 4 l Wasser mit 1 EL Salz aufkochen." },
-    { "icon": "mix", "title": "Nudeln in der Soße schwenken.", "text": "Pappardelle 1 Min. kürzer als auf der Packung kochen. In einer großen Pfanne 2 Kellen Soße bei schwacher Hitze, Nudeln und ca. 150 ml Nudelwasser dazu, schwenken, bis alles glänzt. Mehr Soße, nochmal schwenken." },
-    { "icon": "serve", "title": "Servieren.", "text": "Mit frisch geriebenem Parmigiano." }
+    { "icon": "cut", "title": "Gemüse sehr fein hacken.", "text": "Zwiebeln, Karotten und Sellerie putzen bzw. schälen und so fein wie möglich hacken." },
+    { "icon": "stir", "title": "Soffritto dünsten, kleinste Stufe.", "text": "Butter und Öl in einer Pfanne schmelzen, Gemüse rein. Mind. [30 Min.], bis glasig und weich. Nur dünsten, nicht braten oder bräunen." },
+    { "icon": "sear", "title": "Parallel Hack scharf anbraten.", "text": "Im großen Topf bei hoher Hitze, bis es krümelig und kräftig braun ist. Die Röstaromen machen den Geschmack." },
+    { "icon": "pour", "title": "Wein, dann Milch.", "text": "Mit Weißwein ablöschen, Bratensatz vom Boden lösen. Milch angießen und aufkochen." },
+    { "icon": "mix", "title": "Tomaten, dann Soffritto.", "text": "Tomaten dazu, zerdrücken, aufkochen. Soffritto, Knoblauch und Chili einrühren, mit Meersalz und Pfeffer abschmecken." },
+    { "icon": "simmer", "title": "Lange leise köcheln, kleine Hitze.", "text": "Mind. [2 Std.], ideal bis zu 5 Std. Setzt sie an: Schluck Wasser oder Brühe nach. Fertig, wenn sie dunkelrot, sämig und gleichmäßig gebunden ist." },
+    { "icon": "serve", "title": "Nudeln kochen, servieren.", "text": "Spaghetti nach Packung bissfest kochen, abgießen, auf Teller geben, Soße darüber." }
   ],
-  "side": "Grüner Salat mit Zitrone und Olivenöl.",
-  "drink": "Ein trockener Lambrusco (Grasparossa secco) aus der Emilia oder ein Sangiovese di Romagna.",
-  "source": { "title": "Authentic Bolognese Sauce", "by": "Vincenzo's Plate", "url": "https://www.vincenzosplate.com/authentic-bolognese-sauce/", "remark": "Original für 6 Portionen" },
-  "video": { "youtube": "Gyz7s3cFjZU", "name": "How to Make Authentic Bolognese Sauce Like a Nonna from Bologna" }
+  "side": "Grüner Salat mit Zitrone und Olivenöl, frisch geriebener Parmigiano.",
+  "drink": "Ein trockener Lambrusco (Grasparossa secco) oder ein Sangiovese di Romagna.",
+  "notes": [
+    "Tipp: Für mehr Biss kurz vor Schluss noch etwas frisch gehackte Karotte und Sellerie unterrühren. Reste halten 2–3 Tage im Kühlschrank oder 2–3 Monate eingefroren.",
+    "Weitere Tipps aus Vincenzo's Plate, Authentic Bolognese Sauce (Video unten)."
+  ],
+  "source": { "title": "Die echte Sauce Bolognese", "by": "tillek auf Chefkoch", "url": "https://www.chefkoch.de/rezepte/772011180069862/Die-echte-Sauce-Bolognese.html", "remark": "Original für 6 Portionen" },
+  "video": { "youtube": "Gyz7s3cFjZU", "name": "Vincenzo's Plate: Authentic Bolognese Sauce" }
 }
