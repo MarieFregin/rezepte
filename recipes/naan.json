@@ -1,0 +1,57 @@
+{
+  "name": "Naan",
+  "short": "Fluffige indische Fladenbrote mit Joghurt, in der sehr heißen Pfanne gebacken.",
+  "lead": "Weiches Hefe-Fladenbrot mit Joghurt und Ei, das in der trockenen, sehr heißen Pfanne Blasen wirft und dunkle Röstflecken bekommt. Passt zu jedem Curry.",
+  "description": "Indisches Naan-Brot aus Hefeteig mit Joghurt, Milch und Ei, in der heißen Pfanne gebacken. Nach Antikaorange auf Chefkoch.",
+  "added": "2026-12-05",
+  "icon": "tray",
+  "photo": {
+    "src": "assets/photos/naan.jpg",
+    "alt": "Ein Stapel Naan mit Röstflecken auf einem Holzbrett, daneben Joghurt-Dip, Gewürze und ein Curry",
+    "credit": "Symbolfoto"
+  },
+  "servings": 6,
+  "yield": { "one": "Naan", "many": "Naan" },
+  "time": { "prep": 25, "cook": 30, "active": 40, "extra": "+ 1 Std. gehen" },
+  "category": "Beilage",
+  "cuisine": "Indisch",
+  "tags": ["Brot", "Vegetarisch", "Hefeteig"],
+  "early": "Hefe 20 Min. aufschäumen, Teig 1 Std. gehen lassen: ca. 1¾ Std. vor dem Essen anfangen.",
+  "ingredients": [
+    { "group": "Vorteig", "items": [
+      { "q": "150 ml", "name": "Milch", "note": "lauwarm" },
+      { "q": "½ EL", "name": "Zucker", "bring": false },
+      { "q": "2 TL", "name": "Trockenhefe", "bring": "1 Päckchen Trockenhefe" }
+    ]},
+    { "group": "Teig", "items": [
+      { "q": "500 g", "name": "Weizenmehl", "note": "Type 405, plus etwas zum Ausrollen" },
+      { "q": "½ TL", "name": "Salz", "bring": "Salz" },
+      { "q": "1 TL", "name": "Backpulver", "bring": "Backpulver" },
+      { "q": "2 EL", "name": "Zucker", "bring": "Zucker" },
+      { "q": "2 EL", "name": "Rapsöl", "note": "plus etwas für die Schüssel" },
+      { "q": "150 g", "name": "Vollmilchjoghurt", "note": "3,5 %, glatt gerührt", "bring": "150 g Naturjoghurt 3,5 %" },
+      { "q": "1", "name": "Ei", "note": "Größe L, verquirlt", "bring": "1 Ei" }
+    ]}
+  ],
+  "steps": [
+    { "icon": "mix", "title": "Hefe aktivieren.", "text": "Lauwarme Milch (ca. 37 °C) mit ½ EL Zucker und Hefe verrühren, warm stellen, [20 Min.] bis sie schäumt." },
+    { "icon": "mix", "title": "Teig kneten.", "text": "Mehl, Salz und Backpulver mischen. Restlichen Zucker, Hefemilch, Öl, Joghurt und Ei dazu, [10 Min.] kneten, bis der Teig glatt und geschmeidig ist." },
+    { "icon": "marinate", "title": "Gehen lassen, warmer Ort.", "text": "Teigkugel in einer leicht geölten Schüssel wenden, abdecken, [1 Std.] bis sie sich verdoppelt hat." },
+    { "icon": "roll", "title": "Teilen und ausrollen.", "text": "Kurz durchkneten, in 6 Kugeln teilen, abdecken. Jede Kugel mit etwas Mehl dünn tropfenförmig oder rund ausrollen." },
+    { "icon": "sear", "title": "Backen, Pfanne sehr heiß, ohne Fett.", "text": "Große beschichtete Pfanne oder Crêpepfanne auf höchster Stufe richtig heiß werden lassen. Fladen hinein, bis er Blasen wirft und unten braune Flecken hat, ca. [1–2 Min.]" },
+    { "icon": "sear", "title": "Wenden, nur kurz.", "text": "Zweite Seite wenige Sekunden bräunen, sie verbrennt schnell." },
+    { "icon": "serve", "title": "Warm servieren.", "text": "Fertige Naan in ein Tuch wickeln, bis alle gebacken sind." }
+  ],
+  "side": "Naan ist selbst die Beilage: zu Butter Chicken oder jedem Curry mit Soße.",
+  "sideRecipe": "butter-chicken",
+  "notes": [
+    "Ohne Pfanne: auf dem mit vorgeheizten Blech bei 225 °C ca. 8 Min. backen (Tipp aus den Chefkoch-Kommentaren).",
+    "Teigkugeln lassen sich in Frischhaltefolie einfrieren, ca. 1 Std. auftauen lassen."
+  ],
+  "source": {
+    "title": "Indisches Naan Brot",
+    "by": "Antikaorange auf Chefkoch",
+    "url": "https://www.chefkoch.de/rezepte/246931098493642/Indisches-Naan-Brot.html",
+    "remark": "Original: 1 Portion = 6 Naan"
+  }
+}

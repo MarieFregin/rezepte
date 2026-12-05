@@ -1,0 +1,69 @@
+{
+  "name": "Butter Chicken aus dem Ofen",
+  "short": "Mariniertes Hähnchen aus dem Ofen in sämiger Tomaten-Butter-Sahne-Soße.",
+  "lead": "Der Klassiker vom Lieblings-Inder: Hähnchen in Joghurt und Garam Masala mariniert, im Ofen zart gegart und in einer orange-roten Tomaten-Sahne-Soße mit Butter fertig gezogen.",
+  "description": "Indisches Butter Chicken: Hähnchenbrust in Joghurt-Garam-Masala-Marinade, im Ofen gegart, in Tomaten-Butter-Sahne-Soße mit Ingwer, Knoblauch und Zimt. Nach VanessaV auf Chefkoch.",
+  "added": "2026-12-05",
+  "icon": "pot",
+  "photo": {
+    "src": "assets/photos/butter-chicken.jpg",
+    "alt": "Butter Chicken in orange-roter Soße mit Koriander in einer weißen Schale, daneben Naan, Zitronenscheiben und Chilis",
+    "credit": "Symbolfoto"
+  },
+  "servings": 2,
+  "time": { "prep": 30, "cook": 30, "active": 30, "extra": "+ mind. 1 Std. marinieren" },
+  "category": "Hauptgericht",
+  "cuisine": "Indisch",
+  "tags": ["Geflügel", "Curry", "Am Vortag"],
+  "nutrition": { "calories": 1044, "protein": 77 },
+  "early": "Hähnchen mindestens 1 Std. marinieren, besser schon am Vortag und über Nacht in den Kühlschrank. Naan als Beilage? Der Teig braucht gut 1½ Std.",
+  "ingredients": [
+    { "group": "Hähnchen und Marinade", "items": [
+      { "q": "500 g", "name": "Hähnchenbrust", "note": "oder ausgelöste Schenkel, saftiger" },
+      { "q": "150 g", "name": "Joghurt", "note": "1 Becher", "bring": "150 g Naturjoghurt" },
+      { "q": "1 EL", "name": "Garam Masala" },
+      { "q": "1 TL", "name": "Paprikapulver edelsüß", "bring": "Paprika edelsüß" },
+      { "q": "1 TL", "name": "Cayennepfeffer" },
+      { "q": "1 EL", "name": "Limettensaft", "note": "oder Zitrone", "bring": "1 Limette" },
+      { "q": "1 TL", "name": "Salz", "bring": "Salz" },
+      { "q": "1 Stück", "name": "Ingwer", "note": "daumengroß, gerieben", "bring": "1 Stück Ingwer" },
+      { "q": "1", "name": "Knoblauchzehe", "note": "gepresst", "bring": "Knoblauch" }
+    ]},
+    { "group": "Soße", "items": [
+      { "q": "4 EL", "name": "Butter", "note": "2 + 2 EL" },
+      { "q": "1", "name": "Zwiebel", "note": "fein gehackt" },
+      { "q": "500 g", "name": "passierte Tomaten" },
+      { "q": "1 TL", "name": "Zimt" },
+      { "q": "2 TL", "name": "Cayennepfeffer", "note": "scharf, siehe Hinweis", "bring": false },
+      { "q": "1 TL", "name": "Salz", "bring": false },
+      { "q": "1 Stück", "name": "Ingwer", "note": "daumengroß, gerieben", "bring": false },
+      { "q": "1", "name": "Knoblauchzehe", "note": "gepresst", "bring": false },
+      { "q": "1 EL", "name": "Honig" },
+      { "q": "150 ml", "name": "Sahne", "bring": "1 Becher Sahne" },
+      { "name": "Koriandergrün", "note": "zum Bestreuen", "optional": true, "bring": "1 Bund Koriander" }
+    ]}
+  ],
+  "steps": [
+    { "icon": "marinate", "title": "Hähnchen marinieren.", "text": "In Stücke schneiden. Joghurt, Garam Masala, Paprika, Cayenne, Limettensaft, Salz, Ingwer und Knoblauch verrühren, mit dem Fleisch in einer Auflaufform mischen." },
+    { "icon": "fridge", "title": "Ziehen lassen, Kühlschrank.", "text": "Mindestens [1 Std.], besser über Nacht." },
+    { "icon": "oven", "title": "Ofen auf 200 °C Ober-/Unterhitze.", "text": "Fleisch in der Form [25 Min.] garen, bis es innen 74 °C hat und nicht mehr rosa ist." },
+    { "icon": "stir", "title": "Zwiebel anschwitzen, mittlere Hitze.", "text": "Parallel zum Ofen: 2 EL Butter, Zwiebel glasig dünsten." },
+    { "icon": "simmer", "title": "Soße köcheln, kleine Hitze, Deckel drauf.", "text": "Tomaten, Zimt, Salz, Cayenne, Ingwer und Knoblauch dazu, [20 Min.] köcheln, ab und zu umrühren." },
+    { "icon": "pour", "title": "Butter, Honig, Sahne dazu.", "text": "Restliche 2 EL Butter, Honig und Sahne einrühren, [3 Min.] köcheln, bis die Soße orange-rot und sämig ist." },
+    { "icon": "taste", "title": "Hähnchen in die Soße.", "text": "Fleisch ohne Marinade aus der Form heben, unterrühren, [2 Min.] mitziehen lassen. Nicht länger, sonst wird es trocken. Abschmecken." },
+    { "icon": "serve", "title": "Anrichten.", "text": "Mit gehacktem Koriander bestreuen, mit Reis oder Naan servieren." }
+  ],
+  "side": "Basmatireis oder Naan.",
+  "sideRecipe": "naan",
+  "drink": "Kühles Pils oder trockener Grauburgunder.",
+  "notes": [
+    "Schärfe: Original sind 2 TL Cayenne in der Soße plus 1 TL in der Marinade, das ist ziemlich scharf. Chefkoch rät, mit ½ TL in der Soße zu starten; für Kinder ganz weglassen und am Tisch nachwürzen.",
+    "Mehr Röstaroma: Hähnchen nach dem Garen 2–3 Min. unter den Ofengrill (Tipp der Chefkoch-Community)."
+  ],
+  "source": {
+    "title": "Indisches Butter Chicken aus dem Ofen",
+    "by": "VanessaV auf Chefkoch",
+    "url": "https://www.chefkoch.de/rezepte/2766911428603391/Indisches-Butter-Chicken-aus-dem-Ofen.html",
+    "remark": "Original für 2 Portionen"
+  }
+}

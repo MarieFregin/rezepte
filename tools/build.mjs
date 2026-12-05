@@ -186,7 +186,7 @@ ${r.steps.map(s => `<li>${ill(s.icon)}<strong>${esc(s.title)}</strong> ${stepHtm
 </div>
 ${r.side || r.drink ? `<section class="pairing">
 <h2>Dazu</h2>
-${r.side ? `<p><strong>Beilage:</strong> ${esc(r.side)}</p>` : ''}
+${r.side ? `<p><strong>Beilage:</strong> ${esc(r.side)}${r.sideRecipe ? ` <a class="side-link" href="../${r.sideRecipe}/">Rezept: ${esc(NAMES[r.sideRecipe])}</a>` : ''}</p>` : ''}
 ${r.drink ? `<p><strong>Getränk:</strong> ${esc(r.drink)}</p>` : ''}
 </section>` : ''}
 ${(r.notes || []).map(n => `<p class="aside">${esc(n)}</p>`).join('\n')}
@@ -258,6 +258,9 @@ const list = files.map(f => {
   check(slug, r);
   return { slug, r };
 }).filter(Boolean);
+
+const NAMES = Object.fromEntries(list.map(({ slug, r }) => [slug, r.name]));
+for (const { slug, r } of list) if (r.sideRecipe && !NAMES[r.sideRecipe]) problems.push(`${slug}: sideRecipe "${r.sideRecipe}" gibt es nicht`);
 
 if (problems.length) { console.error('Build abgebrochen:\n  ' + problems.join('\n  ')); process.exit(1); }
 

@@ -61,6 +61,7 @@ The generated `index.html` files are committed, because GitHub Pages serves `mai
     { "icon": "sear", "title": "Hähnchen anbraten, mittelhohe Hitze.", "text": "Hautseite [2–3 Min.] bis tief goldbraun." }
   ],
   "side": "Kartoffelpüree.",             // optional
+  "sideRecipe": "naan",                  // optional: slug of a recipe on the site, linked after the side
   "drink": "Trockener Spätburgunder.",   // optional
   "notes": ["Small print under the recipe."],  // optional
   "source": { "title": "Coq au Vin", "by": "RecipeTin Eats", "url": "https://…", "remark": "Original für 6 Portionen" },
