@@ -1,8 +1,8 @@
-# Unsere Küche
+# Maries Rezepte
 
-Our family recipes as a small website: made for the phone at the stove, prints on one A4 page, and sends the ingredients to the Bring! app with one tap.
+My favourite recipes as a small website: made for the phone at the stove, prints on one A4 page, and sends the ingredients to the Bring! app with one tap.
 
-Live: https://alfstable.github.io/rezepte/
+Live: https://mariefregin.github.io/rezepte/
 
 ## What the site does
 - **Home page**: photo grid (the drawn dish icon when a recipe has no photo), search by dish or ingredient (`tomat` finds everything with tomatoes), filter by category or tag. Search and filters end up in the URL, so a filtered list can be shared.
@@ -27,7 +27,7 @@ Every recipe is one JSON file in `recipes/`. `tools/build.mjs` turns them into t
 The generated `index.html` files are committed, because GitHub Pages serves `main` as it is. Never edit them by hand; edit the JSON and rebuild.
 
 ## Adding a recipe
-1. Create `recipes/<slug>.json` (lowercase, hyphens, no umlauts: `kaesespaetzle`). Copy an existing one as a start.
+1. Create `recipes/<slug>.json` (lowercase, hyphens, no umlauts: `kaesespaetzle`). Use the format below as a start.
 2. If it has a hero photo (`assets/photos/<slug>.jpg`, 16:9, 1200 px wide): `python3 tools/thumbs.py` makes the 4:3 overview thumbnail.
 3. `node tools/build.mjs` (no install needed). It stops with a clear message if something is missing or wrong.
 4. `node tools/check.mjs` (needs Playwright). Every recipe must print on **one** A4 page; shorten text if it spills.
@@ -43,7 +43,7 @@ The generated `index.html` files are committed, because GitHub Pages serves `mai
   "added": "2026-11-30",                 // newest recipes come first on the home page
   "icon": "pot",                         // dish illustration, see icons below
   "servings": 4,
-  "printPages": 2,                       // optional: allow more than one A4 page (only when Aron agreed)
+  "printPages": 2,                       // optional: allow more than one A4 page
   "yield": { "one": "Blech", "many": "Bleche", "note": "ca. 70 Stück" },  // optional: count trays etc. instead of portions
   "time": { "prep": 20, "cook": 90, "active": 50, "extra": "+ über Nacht marinieren" },  // minutes; extra optional
   "category": "Hauptgericht",
@@ -77,8 +77,13 @@ Rules:
 - **Bring line**: by default `q + name` (e.g. `800 g Süßkartoffeln`), German supermarket names. Use `"bring"` when the shopping item differs (a string, a list, or `false` to leave it out).
 - **Optional**: `"optional": true` on a group or an item adds ` (optional)` to its Bring lines, so it can be spotted and unticked in Bring's import screen (Bring has no ingredient sections). Name the group e.g. `"Toppings (optional)"` so the page says it too.
 - **Steps**: start with the action and the heat or doneness cue. `[ … ]` marks a time; times up to 6 hours become tappable timers.
-- **Illustrations**: drawn SVGs only. A hero `photo` is optional and only when we chose it on purpose; always credit it. Step icons: `cut marinate fridge dry simmer oven sear stir pour serve mix taste roll spread`. Dish icons: `pasta bowl pot tray`. New ones go into `assets/icons.svg` (64×64, classes `i-o` line, `i-s` fill, `i-a` accent).
+- **Illustrations**: drawn SVGs only. A hero `photo` is optional and only when chosen on purpose; always credit it. Step icons: `cut marinate fridge dry simmer oven sear stir pour serve mix taste roll spread`. Dish icons: `pasta bowl pot tray`. New ones go into `assets/icons.svg` (64×64, classes `i-o` line, `i-s` fill, `i-a` accent).
 - **Source**: always credit with a link.
-- No caraway (Kümmel); the build refuses it. Cumin (Kreuzkümmel) is fine.
+
+### Who we cook for
+- Ludwigsburg, cooking for me and my family; shopping in German supermarkets, so German product names in Bring.
+- **Allergies: no onions (also no shallots, spring onions) and no sun-dried tomatoes.** The build refuses them. Adapt recipes instead of dropping them, and say so in `notes`.
+- **Not spicy.** Leave out or strongly reduce chili, cayenne, hot curry paste etc.; name the change in `notes`.
+- Drink suggestion: white wine where it fits.
 
 Font: Bitter (SIL Open Font License), self-hosted in `assets/fonts/` so no request goes to Google.
