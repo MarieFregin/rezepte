@@ -1,0 +1,41 @@
+{
+  "name": "Brokkoli-Hähnchensuppe mit Käse",
+  "short": "Cremige Suppe mit Hähnchen, Brokkoli und Cheddar, in 30 Minuten fertig.",
+  "lead": "Eine sättigende Feierabendsuppe aus einem Topf. Ohne Zwiebeln, mit Staudensellerie für die Würze.",
+  "description": "Cremige Brokkoli-Hähnchensuppe mit Käse aus einem Topf. Nach Kochen Mit Uns, ohne Zwiebeln angepasst.",
+  "added": "2026-12-05",
+  "icon": "pot",
+  "servings": 4,
+  "time": { "prep": 10, "cook": 20, "active": 25 },
+  "category": "Hauptgericht",
+  "cuisine": "Amerikanisch",
+  "tags": ["Suppe", "Geflügel", "Ein Topf", "Familie"],
+  "nutrition": { "calories": 430, "protein": 46 },
+  "ingredients": [
+    { "items": [
+      { "q": "500 g", "name": "Hähnchenbrustfilet", "note": "in mundgerechten Würfeln" },
+      { "q": "500 g", "name": "Brokkoli", "note": "in kleinen Röschen" },
+      { "q": "2 Stangen", "name": "Staudensellerie", "note": "fein gewürfelt (statt Zwiebel)" },
+      { "q": "2", "name": "Knoblauchzehen", "note": "fein gehackt", "bring": "Knoblauch" },
+      { "q": "1 EL", "name": "Olivenöl" },
+      { "q": "1 EL", "name": "Mehl" },
+      { "q": "750 ml", "name": "Hühnerbrühe" },
+      { "q": "250 ml", "name": "Milch" },
+      { "q": "200 g", "name": "Cheddar", "note": "gerieben", "bring": "200 g Cheddar, gerieben" },
+      { "name": "Salz, Pfeffer", "bring": ["Salz", "Pfeffer"] },
+      { "q": "½ Bund", "name": "Petersilie", "note": "zum Bestreuen", "bring": "1 Bund Petersilie" }
+    ]}
+  ],
+  "steps": [
+    { "icon": "cut", "title": "Alles vorbereiten.", "text": "Hähnchen würfeln, Brokkoli in kleine Röschen teilen, Sellerie fein würfeln, Knoblauch hacken, Käse reiben." },
+    { "icon": "sear", "title": "Hähnchen anbraten, mittlere Hitze.", "text": "Öl im großen Topf erhitzen, Hähnchen rundum goldbraun anbraten [5–6 Min.]. Herausnehmen und beiseitestellen." },
+    { "icon": "stir", "title": "Gemüse andünsten.", "text": "Sellerie und Knoblauch im selben Topf weich dünsten [2–3 Min.], Brokkoli dazugeben und mitbraten [3–4 Min.]." },
+    { "icon": "pour", "title": "Mehl darüberstäuben, dann aufgießen.", "text": "Mehl unterrühren. Brühe und Milch langsam unter ständigem Rühren dazugießen, damit keine Klümpchen entstehen." },
+    { "icon": "simmer", "title": "Sanft köcheln, bis der Brokkoli weich ist.", "text": "Aufkochen und offen köcheln lassen [10 Min.]." },
+    { "icon": "serve", "title": "Hähnchen und Käse unterrühren.", "text": "Hähnchen zurück in den Topf geben und durchziehen lassen [2 Min.]. Hitze reduzieren, Käse einrühren, bis er geschmolzen ist (nicht mehr kochen). Mit Salz und Pfeffer abschmecken, mit Petersilie bestreuen." }
+  ],
+  "side": "Frisches Baguette oder Bauernbrot.",
+  "drink": "Ein Glas trockener Weißwein, z. B. Grauburgunder oder Chardonnay.",
+  "notes": ["Angepasst: Die Zwiebel aus dem Original ist durch Staudensellerie ersetzt. Portionen und Kalorien sind geschätzt, das Original nennt keine Portionszahl."],
+  "source": { "title": "Brokkoli Hähnchensuppe mit Käse in 20 Minuten fertig", "by": "Kadira Redzic, Kochen Mit Uns", "url": "https://kochenmituns.com/brokkoli-hahnchensuppe-mit-kase-in-20-minuten-fertig/" }
+}
