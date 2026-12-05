@@ -9,7 +9,7 @@
   "time": {
     "prep": 30,
     "cook": 150,
-    "active": 50
+    "active": 65
   },
   "category": "Hauptgericht",
   "cuisine": "Deutsch",
@@ -20,7 +20,7 @@
     "Wochenende",
     "Am Vortag"
   ],
-  "early": "Die Rouladen schmoren gut 2 Std., also ca. 3 Std. vor dem Essen anfangen. Am Vortag geschmort und in der Soße aufgewärmt schmecken sie noch besser.",
+  "early": "Gut 2 Std. Schmorzeit: ca. 3 Std. vor dem Essen anfangen. Am Vortag geschmort schmecken sie noch besser.",
   "ingredients": [
     {
       "group": "Füllung",
@@ -33,7 +33,7 @@
         {
           "q": "4 Scheiben",
           "name": "Rinderrouladen",
-          "note": "aus der Oberschale, je ca. 150 g",
+          "note": "aus der Oberschale",
           "bring": "4 Rinderrouladen"
         },
         {
@@ -43,13 +43,12 @@
         {
           "q": "8 Scheiben",
           "name": "geräucherter Bauchspeck",
-          "note": "dünn geschnitten",
           "bring": "8 Scheiben Bacon (Bauchspeck)"
         },
         {
           "q": "3",
           "name": "Gewürzgurken",
-          "note": "längs in Streifen",
+          "note": "in Streifen",
           "bring": "1 Glas Gewürzgurken"
         }
       ]
@@ -60,12 +59,12 @@
         {
           "q": "1",
           "name": "Möhre",
-          "note": "2 lange Streifen für die Füllung, Rest gewürfelt"
+          "note": "2 Streifen, Rest gewürfelt"
         },
         {
           "q": "½",
           "name": "Knollensellerie",
-          "note": "2 Streifen für die Füllung, Rest gewürfelt",
+          "note": "2 Streifen, Rest gewürfelt",
           "bring": "1 Knollensellerie"
         },
         {
@@ -83,13 +82,12 @@
         },
         {
           "q": "200 ml",
-          "name": "trockener Rotwein",
-          "note": "z. B. Trollinger oder Spätburgunder"
+          "name": "trockener Rotwein"
         },
         {
           "q": "250 ml",
           "name": "Gemüsebrühe",
-          "note": "heiß; Rinderfond macht die Soße kräftiger"
+          "note": "heiß"
         }
       ]
     },
@@ -98,8 +96,7 @@
       "items": [
         {
           "q": "4 EL",
-          "name": "Rapsöl",
-          "note": "Henssler nimmt Bratöl mit Butter"
+          "name": "Rapsöl"
         },
         {
           "q": "2 EL",
@@ -114,10 +111,62 @@
           ]
         },
         {
-          "q": "4",
-          "name": "Zahnstocher oder Rouladennadeln",
-          "note": "oder Küchengarn",
-          "bring": "Rouladennadeln"
+          "q": "ca. 2 m",
+          "name": "Küchengarn",
+          "bring": "Küchengarn"
+        }
+      ]
+    },
+    {
+      "group": "Semmelknödel",
+      "items": [
+        {
+          "q": "200 g",
+          "name": "Knödelbrot",
+          "note": "oder alte Brötchen"
+        },
+        {
+          "q": "1",
+          "name": "Zwiebel",
+          "bring": "1 Zwiebel"
+        },
+        {
+          "q": "1",
+          "name": "Knoblauchzehe",
+          "bring": "Knoblauch"
+        },
+        {
+          "q": "1 EL",
+          "name": "Butter",
+          "bring": false
+        },
+        {
+          "q": "150 ml",
+          "name": "Milch"
+        },
+        {
+          "q": "50 ml",
+          "name": "Sahne",
+          "bring": "1 Becher Sahne"
+        },
+        {
+          "q": "2",
+          "name": "Eier"
+        },
+        {
+          "q": "30 g",
+          "name": "Bergkäse",
+          "note": "gerieben"
+        },
+        {
+          "q": "½ Bund",
+          "name": "Petersilie",
+          "note": "gehackt",
+          "bring": "1 Bund glatte Petersilie"
+        },
+        {
+          "name": "Muskatnuss",
+          "bring": "Muskatnuss"
         }
       ]
     }
@@ -126,17 +175,17 @@
     {
       "icon": "stir",
       "title": "Zwiebelstreifen anschwitzen, mittlere Hitze.",
-      "text": "1 EL Öl und 1 EL Butter in der Pfanne, Zwiebelstreifen [ca. 10 Min.] bis glasig. Abkühlen lassen. Parallel: Gurken, Möhre und Sellerie schneiden."
+      "text": "1 EL Öl, 1 EL Butter, Zwiebelstreifen [ca. 10 Min.] bis glasig. Abkühlen lassen."
     },
     {
       "icon": "spread",
       "title": "Fleisch bestreichen und belegen.",
-      "text": "Rouladen flach auslegen, salzen, pfeffern, mit Paprika würzen. Untere zwei Drittel mit Senf bestreichen, je 2 Scheiben Speck drauf. 2 Rouladen mit je 2 Gurkenstreifen, 2 mit je 1 Möhren-, 1 Sellerie- und 1 Gurkenstreifen belegen. Zwiebelstreifen darüber."
+      "text": "Salzen, pfeffern, Paprika. Untere zwei Drittel mit Senf bestreichen, je 2 Scheiben Speck. 2 Rouladen mit je 2 Gurkenstreifen, 2 mit Möhre, Sellerie und 1 Gurke belegen, Zwiebeln darüber."
     },
     {
       "icon": "roll",
-      "title": "Aufrollen und feststecken.",
-      "text": "Seiten etwas über die Füllung schlagen, von unten straff aufrollen, mit Zahnstochern oder Küchengarn fixieren. Außen salzen und pfeffern."
+      "title": "Aufrollen und binden.",
+      "text": "Seiten einschlagen, straff aufrollen, mit Küchengarn längs und quer fest binden. Außen salzen, pfeffern."
     },
     {
       "icon": "sear",
@@ -146,33 +195,43 @@
     {
       "icon": "stir",
       "title": "Gemüse rösten, mittlere Hitze.",
-      "text": "2 EL Öl dazu, Zwiebel-, Möhren- und Selleriewürfel [ca. 5 Min.] rösten. Tomatenmark [2 Min.] mitrösten, mit Mehl bestäuben, kurz anschwitzen."
+      "text": "2 EL Öl, Gemüsewürfel [ca. 5 Min.] rösten. Tomatenmark [2 Min.] mit, Mehl darüber, kurz anschwitzen."
     },
     {
       "icon": "pour",
       "title": "Mit Rotwein ablöschen.",
-      "text": "Wein angießen, Bratsatz loskratzen und kurz einkochen. Rouladen zurück in den Topf, heiße Brühe angießen, bis sie halb bedeckt sind."
+      "text": "Wein angießen, Bratsatz loskratzen. Rouladen zurück, heiße Brühe dazu."
     },
     {
       "icon": "simmer",
       "title": "Zugedeckt schmoren, kleine Hitze.",
-      "text": "Leise köcheln, [ca. 2 Std.] Nach der Hälfte wenden, bei Bedarf etwas Wasser nachgießen. Fertig, wenn eine Gabel ohne Widerstand hineingleitet."
+      "text": "Leise köcheln, [ca. 2 Std.], nach der Hälfte wenden. Fertig, wenn eine Gabel ohne Widerstand hineingleitet."
+    },
+    {
+      "icon": "mix",
+      "title": "Knödelmasse ansetzen.",
+      "text": "Zwiebel und Knoblauch reiben, in Butter glasig dünsten. Milch und Sahne dazu, mit Salz, Pfeffer, Muskat würzen, aufkochen. Über das Brot gießen, Eier, Käse, Petersilie unterheben, [20 Min.] ziehen lassen."
     },
     {
       "icon": "taste",
       "title": "Soße fertig machen.",
-      "text": "Rouladen herausnehmen, warm halten. Soße durch ein Sieb drücken, aufkochen, 1 EL kalte Butter einrühren, abschmecken."
+      "text": "Rouladen herausnehmen. Soße durch ein Sieb drücken, aufkochen, 1 EL kalte Butter einrühren, abschmecken."
+    },
+    {
+      "icon": "simmer",
+      "title": "Knödel garen, Wasser nur sieden.",
+      "text": "Mit nassen Händen golfballgroße Knödel formen, in siedendem Salzwasser [10–15 Min.] ziehen lassen, bis sie oben schwimmen."
     },
     {
       "icon": "serve",
       "title": "Anrichten.",
-      "text": "Spieße oder Garn entfernen, Rouladen mit reichlich Soße servieren."
+      "text": "Garn entfernen, Rouladen mit Knödeln und reichlich Soße servieren."
     }
   ],
-  "side": "Petersilienkartoffeln wie bei Henssler, oder Spätzle und Rotkohl.",
-  "drink": "Ein trockener Lemberger oder Trollinger aus Württemberg, gern derselbe wie in der Soße.",
+  "side": "Rotkohl oder grüne Bohnen.",
+  "drink": "Trockener Lemberger oder Trollinger aus Württemberg.",
   "notes": [
-    "Henssler rechnet 2 Rouladen pro Person. Würzsalz, Pfeffermix und Würzkraft aus seiner Serie sind hier durch Salz, Pfeffer und Paprika ersetzt, das Bratöl mit Butter durch Rapsöl."
+    "Henssler-Gewürze und Bratöl durch Salz, Pfeffer, Paprika und Rapsöl ersetzt. Garn statt Nadeln und Knödel nach Tim Armann (Brot mit Ei)."
   ],
   "source": {
     "title": "Schnelles Rinderrouladen Rezept",
