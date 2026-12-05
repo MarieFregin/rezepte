@@ -2,48 +2,167 @@
   "name": "Süßkartoffel-Beef-Bowls mit Street-Corn",
   "short": "Ofen-Süßkartoffeln, Taco-Hack und cremiger Röstmais.",
   "lead": "Ofen-Süßkartoffeln, Taco-Rinderhack und cremiger Röstmais. Schnelles Feierabendessen mit viel Eiweiß.",
-  "description": "High-Protein-Bowl mit Ofen-Süßkartoffeln, Taco-Rinderhack und cremigem Röstmais.",
+  "description": "High-Protein-Bowl mit Ofen-Süßkartoffeln, Taco-Rinderhack und cremigem Röstmais. Nach Pinch of Yum, angepasst.",
   "added": "2026-11-30",
   "icon": "bowl",
+  "photo": {
+    "src": "assets/photos/strassenmais-beef-bowls.jpg",
+    "alt": "Bowl mit Ofen-Süßkartoffeln, krümeligem Rinderhack, cremigem Street-Corn, roten Zwiebeln und Koriander",
+    "credit": "Pinch of Yum",
+    "href": "https://pinchofyum.com/street-corn-beef-and-sweet-potato-bowls"
+  },
   "servings": 4,
-  "time": { "prep": 10, "cook": 25, "active": 25 },
+  "time": {
+    "prep": 15,
+    "cook": 20,
+    "active": 30
+  },
   "category": "Hauptgericht",
   "cuisine": "Mexikanisch inspiriert",
-  "tags": ["Rind", "Feierabend", "Viel Eiweiß", "Heißluftfritteuse"],
-  "nutrition": { "calories": 495, "protein": 42 },
+  "tags": [
+    "Rind",
+    "Feierabend",
+    "Viel Eiweiß",
+    "Heißluftfritteuse"
+  ],
+  "nutrition": {
+    "calories": 495,
+    "protein": 42
+  },
   "ingredients": [
-    { "group": "Süßkartoffeln", "items": [
-      { "q": "800 g", "name": "Süßkartoffeln" },
-      { "q": "2 EL", "name": "Olivenöl" },
-      { "q": "je 1 TL", "name": "Knoblauch-, Zwiebel- und Paprikapulver", "bring": ["1 TL Knoblauchpulver", "1 TL Zwiebelpulver", "1 TL Paprikapulver"] },
-      { "name": "Salz, Pfeffer", "bring": ["Salz", "Pfeffer"] }
-    ]},
-    { "group": "Taco-Hack", "items": [
-      { "q": "500 g", "name": "Rinderhackfleisch", "note": "mager" },
-      { "q": "1 Beutel", "name": "Taco-Gewürzmischung" }
-    ]},
-    { "group": "Street-Corn", "items": [
-      { "q": "300 g", "name": "TK-Mais" },
-      { "q": "60 g", "name": "Crème fraîche" },
-      { "q": "120 g", "name": "Griechischer Joghurt", "note": "(oder pürierter Hüttenkäse)" },
-      { "q": "1 Bund", "name": "Frühlingszwiebeln", "note": "in Ringen" },
-      { "q": "1", "name": "Bio-Limette", "note": "Saft und Abrieb", "bring": "1 Limette" },
-      { "q": "25 g", "name": "Parmesan", "note": "fein gerieben" },
-      { "q": "1 TL", "name": "Chiliflocken" }
-    ]},
-    { "group": "Toppings (optional)", "items": [
-      { "q": "1", "name": "Avocado" },
-      { "q": "½ Bund", "name": "Koriander", "bring": "1 Bund Koriander" }
-    ]}
+    {
+      "group": "Süßkartoffeln",
+      "items": [
+        {
+          "q": "800 g",
+          "name": "Süßkartoffeln"
+        },
+        {
+          "q": "2 EL",
+          "name": "Olivenöl"
+        },
+        {
+          "q": "je 1 TL",
+          "name": "Knoblauch-, Zwiebel- und Paprikapulver",
+          "bring": [
+            "1 TL Knoblauchpulver",
+            "1 TL Zwiebelpulver",
+            "1 TL Paprikapulver"
+          ]
+        },
+        {
+          "name": "Salz, Pfeffer",
+          "bring": [
+            "Salz",
+            "Pfeffer"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Taco-Hack",
+      "items": [
+        {
+          "q": "500 g",
+          "name": "Rinderhackfleisch",
+          "note": "mager"
+        },
+        {
+          "q": "1 Beutel",
+          "name": "Taco-Gewürzmischung"
+        }
+      ]
+    },
+    {
+      "group": "Street-Corn",
+      "items": [
+        {
+          "q": "300 g",
+          "name": "TK-Mais"
+        },
+        {
+          "q": "60 g",
+          "name": "Crème fraîche"
+        },
+        {
+          "q": "120 g",
+          "name": "Griechischer Joghurt",
+          "note": "(oder pürierter Hüttenkäse)"
+        },
+        {
+          "q": "1 Bund",
+          "name": "Frühlingszwiebeln",
+          "note": "in Ringen"
+        },
+        {
+          "q": "1",
+          "name": "Bio-Limette",
+          "note": "Saft und Abrieb",
+          "bring": "1 Limette"
+        },
+        {
+          "q": "25 g",
+          "name": "Parmesan",
+          "note": "fein gerieben"
+        },
+        {
+          "q": "1 TL",
+          "name": "Chiliflocken"
+        }
+      ]
+    },
+    {
+      "group": "Toppings (optional)",
+      "items": [
+        {
+          "q": "1",
+          "name": "Avocado"
+        },
+        {
+          "q": "½ Bund",
+          "name": "Koriander",
+          "bring": "1 Bund Koriander"
+        }
+      ]
+    }
   ],
   "steps": [
-    { "icon": "cut", "title": "Süßkartoffeln würfeln und würzen.", "text": "In 2 cm Würfel schneiden, mit Öl, Salz, Pfeffer und den Gewürzpulvern mischen." },
-    { "icon": "oven", "title": "Garen, bis goldbraun und weich.", "text": "Heißluftfritteuse 200 °C, [18–20 Min.], nach der Hälfte schwenken. Backofen: 220 °C Umluft, [25–30 Min.] Währenddessen weiter mit Schritt 3." },
-    { "icon": "sear", "title": "Mais rösten, mittelhohe Hitze.", "text": "In etwas Öl [ca. 5 Min.] braten und nur selten rühren, bis braune Röststellen entstehen. Salzen, pfeffern." },
-    { "icon": "mix", "title": "Street-Corn anrühren.", "text": "Mais in eine Schüssel geben, mit Crème fraîche, Joghurt, Frühlingszwiebeln, Limette, Parmesan und Chiliflocken mischen." },
-    { "icon": "sear", "title": "Hack scharf anbraten.", "text": "In derselben Pfanne bei hoher Hitze krümelig braten, bis es braun ist. Taco-Gewürz und einen Schuss Wasser einrühren, [1–2 Min.] eindicken." },
-    { "icon": "serve", "title": "Anrichten.", "text": "Süßkartoffeln auf die Schalen verteilen, Hack und Street-Corn darauf, mit Avocado, Koriander und Chiliflocken toppen." }
+    {
+      "icon": "cut",
+      "title": "Süßkartoffeln würfeln und würzen.",
+      "text": "Schälen, in 2 cm Würfel schneiden, mit Öl, Salz, Pfeffer und den Gewürzpulvern mischen."
+    },
+    {
+      "icon": "oven",
+      "title": "Garen, bis weich und leicht golden.",
+      "text": "Heißluftfritteuse 190 °C, [ca. 13 Min.], nach der Hälfte schwenken. Backofen: 200 °C Ober-/Unterhitze, [ca. 25 Min.] Parallel weiter mit dem Mais."
+    },
+    {
+      "icon": "sear",
+      "title": "Mais rösten, mittelhohe Hitze.",
+      "text": "Aufgetauten Mais trocken tupfen, in etwas Öl [ca. 5 Min.] braten und selten rühren, bis braune Röststellen entstehen. Ersetzt den feuergerösteten Mais aus dem Original."
+    },
+    {
+      "icon": "mix",
+      "title": "Street-Corn anrühren.",
+      "text": "Mais mit Frühlingszwiebeln, Limette, Parmesan und Chiliflocken mischen. Crème fraîche und Joghurt zuletzt nach Gefühl unterrühren, abschmecken."
+    },
+    {
+      "icon": "sear",
+      "title": "Hack zuletzt braten, mittelhohe Hitze.",
+      "text": "1 EL Öl in die Pfanne, Hack in groben Stücken einlegen und ungestört braun werden lassen, [3–4 Min.] Dann zerkrümeln und durchbraten. Taco-Gewürz und 2–3 EL Wasser einrühren, [1–2 Min.] bis es saftig glänzt."
+    },
+    {
+      "icon": "serve",
+      "title": "Anrichten.",
+      "text": "Süßkartoffeln und heißes Hack in die Schalen, Street-Corn darauf, mit Avocado, Koriander und Chiliflocken toppen."
+    }
   ],
   "drink": "Ein kühles, trockenes Pils oder Mineralwasser mit Limette.",
-  "source": { "title": "Instagram-Reel", "url": "https://www.instagram.com/reel/DftZUscAkjY/" }
+  "source": {
+    "title": "Street Corn Beef and Sweet Potato Bowls",
+    "by": "Pinch of Yum",
+    "url": "https://pinchofyum.com/street-corn-beef-and-sweet-potato-bowls",
+    "remark": "zuerst als Instagram-Reel gesehen"
+  }
 }
