@@ -10,8 +10,8 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const SITE = 'https://alfstable.github.io/rezepte/';
-const SITE_NAME = 'Unsere Küche';
+const SITE = 'https://mariefregin.github.io/rezepte/';
+const SITE_NAME = 'Maries Rezepte';
 
 // ---------- helpers ----------
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -73,8 +73,10 @@ function check(slug, r) {
   for (const k of need) if (r[k] == null) problems.push(`${slug}: "${k}" fehlt`);
   if (!/^[a-z0-9-]+$/.test(slug)) problems.push(`${slug}: Dateiname nur a-z, 0-9 und Bindestriche`);
   for (const id of [r.icon, ...r.steps.map(s => s.icon)]) if (!symbols[id]) problems.push(`${slug}: Icon "${id}" gibt es nicht in assets/icons.svg`);
+  // Allergies: no onions of any kind, no sun-dried tomatoes.
   const all = JSON.stringify(r).toLowerCase();
-  if (/(^|[^z])kümmel/.test(all.replace(/kreuzkümmel/g, ''))) problems.push(`${slug}: enthält Kümmel`);
+  if (/zwiebel|schalotte/.test(all)) problems.push(`${slug}: enthält Zwiebeln oder Schalotten (Allergie)`);
+  if (/getrocknete\w* tomate|tomaten, getrocknet|soft-?tomate/.test(all)) problems.push(`${slug}: enthält getrocknete Tomaten (Allergie)`);
   for (const g of r.ingredients) for (const it of g.items) {
     if (it.q && !parseQ(it.q)) problems.push(`${slug}: Menge "${it.q}" nicht lesbar (Format: "350 g", "ca. 1 l", "3–4 Zweige")`);
   }
@@ -227,13 +229,13 @@ function homePage(list) {
 <a href="${slug}/"><span class="pic${r.photo ? '' : ' drawn'}">${pic}</span><span class="ct"><strong>${esc(r.name)}</strong><span class="cs">${esc(r.short)}</span><span class="cm"><span>${fmtMin(total)}</span><span class="cx">${amount}</span></span></span></a>
 </li>`;
   }).join('\n');
-  return `${head({ title: `${SITE_NAME} – unsere Familienrezepte`, desc: 'Unsere Familienrezepte, phone-tauglich zum Kochen, zum Ausdrucken und mit einem Tipp in die Bring!-Einkaufsliste.', url: SITE, depth: '' })}
+  return `${head({ title: `${SITE_NAME} – meine Lieblingsrezepte`, desc: 'Meine Lieblingsrezepte, phone-tauglich zum Kochen, zum Ausdrucken und mit einem Tipp in die Bring!-Einkaufsliste.', url: SITE, depth: '' })}
 <body class="home">
 ${sprite(list.map(x => x.r.icon))}
 <main class="wrap">
 <header class="home-head">
 <h1>${SITE_NAME}</h1>
-<p class="lead">Was wir gerne kochen, und was als Nächstes dran ist.</p>
+<p class="lead">Was ich gerne koche, und was als Nächstes dran ist.</p>
 </header>
 <div class="finder" role="search">
 <label class="search"><span class="visually-hidden">Rezepte durchsuchen</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="Rezept oder Zutat suchen" autocomplete="off" enterkeyhint="search"></label>
@@ -243,7 +245,7 @@ ${sprite(list.map(x => x.r.icon))}
 <ul class="cards" id="cards">
 ${cards}
 </ul>
-<p class="empty" id="empty" hidden>Nichts gefunden. Anderen Suchbegriff probieren oder <button type="button" class="link" id="clear">Filter löschen</button>.</p>
+${list.length ? '' : '<p class="empty">Noch keine Rezepte. Das erste kommt bald.</p>\n'}<p class="empty" id="empty" hidden>Nichts gefunden. Anderen Suchbegriff probieren oder <button type="button" class="link" id="clear">Filter löschen</button>.</p>
 </main>
 <script src="assets/home.js?v=${V.home}"></script>
 </body>

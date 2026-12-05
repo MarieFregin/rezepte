@@ -20,7 +20,7 @@
     });
     chips.forEach(function (c) { c.setAttribute('aria-pressed', active.indexOf(c.dataset.tag) > -1); });
     count.textContent = shown === cards.length ? cards.length + ' Rezepte' : shown + ' von ' + cards.length + ' Rezepten';
-    empty.hidden = shown > 0;
+    empty.hidden = shown > 0 || !cards.length;
     if (push) {
       var p = new URLSearchParams(); if (q.value.trim()) p.set('q', q.value.trim()); active.forEach(function (t) { p.append('tag', t); });
       history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : ''));
