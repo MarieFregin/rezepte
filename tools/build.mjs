@@ -205,15 +205,26 @@ ${r.video ? `<details class="video-wrap no-print">
 
 // ---------- home page ----------
 function homePage(list) {
+  // Category first (Hauptgericht, Beilage, Gebäck …), then the tags by how often they occur.
+  const tagsOf = r => [...new Set([r.category, ...autoTags(r)].filter(Boolean))];
+  const cats = [...new Set(list.map(x => x.r.category).filter(Boolean))];
   const counts = {};
   list.forEach(({ r }) => autoTags(r).forEach(t => counts[t] = (counts[t] || 0) + 1));
-  const tags = Object.keys(counts).sort((a, b) => counts[b] - counts[a] || a.localeCompare(b, 'de'));
-  const cards = list.map(({ slug, r }) => {
-    const t = autoTags(r);
+  const tags = [...cats.sort((a, b) => list.filter(x => x.r.category === b).length - list.filter(x => x.r.category === a).length),
+    ...Object.keys(counts).filter(t => !cats.includes(t)).sort((a, b) => counts[b] - counts[a] || a.localeCompare(b, 'de'))];
+  const cards = list.map(({ slug, r }, i) => {
+    const t = tagsOf(r);
     const search = [r.name, r.short, r.cuisine, ...t, ...r.ingredients.flatMap(g => g.items.map(i => i.name))].join(' ').toLowerCase();
     const total = r.time.prep + r.time.cook;
+    let pic;
+    if (r.photo) {
+      const thumb = r.photo.src.replace('assets/photos/', 'assets/photos/thumb/');
+      const src = existsSync(join(ROOT, thumb)) ? thumb : r.photo.src;
+      pic = `<img src="${esc(src)}" alt="" width="600" height="450"${i > 3 ? ' loading="lazy"' : ''} decoding="async">`;
+    } else pic = ill(r.icon, 'card-ill');
+    const amount = `${r.servings} ${esc(r.servings === 1 ? unitOf(r).one : unitOf(r).many)}`;
     return `<li data-tags="${esc(t.join('|'))}" data-search="${esc(search)}">
-<a href="${slug}/">${ill(r.icon, 'card-ill')}<span class="ct"><strong>${esc(r.name)}</strong><span class="cs">${esc(r.short)}</span><span class="cm"><span>${fmtMin(total)}</span>${r.time.extra ? `<span>${esc(r.time.extra.replace(/^\+\s*/, ''))}</span>` : ''}<span>${r.servings} ${esc(r.servings === 1 ? unitOf(r).one : unitOf(r).many)}${r.yield && r.yield.note ? `, ${esc(r.yield.note)}` : ''}</span></span></span></a>
+<a href="${slug}/"><span class="pic${r.photo ? '' : ' drawn'}">${pic}</span><span class="ct"><strong>${esc(r.name)}</strong><span class="cs">${esc(r.short)}</span><span class="cm"><span>${fmtMin(total)}</span><span class="cx">${amount}</span></span></span></a>
 </li>`;
   }).join('\n');
   return `${head({ title: `${SITE_NAME} – unsere Familienrezepte`, desc: 'Unsere Familienrezepte, phone-tauglich zum Kochen, zum Ausdrucken und mit einem Tipp in die Bring!-Einkaufsliste.', url: SITE, depth: '' })}
@@ -222,7 +233,7 @@ ${sprite(list.map(x => x.r.icon))}
 <main class="wrap">
 <header class="home-head">
 <h1>${SITE_NAME}</h1>
-<p class="lead">Was wir gerne kochen. Jedes Rezept schickt seine Zutaten mit einem Tipp an Bring!, passt ausgedruckt auf eine Seite und hält beim Kochen den Bildschirm an.</p>
+<p class="lead">Was wir gerne kochen, und was als Nächstes dran ist.</p>
 </header>
 <div class="finder" role="search">
 <label class="search"><span class="visually-hidden">Rezepte durchsuchen</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="Rezept oder Zutat suchen" autocomplete="off" enterkeyhint="search"></label>

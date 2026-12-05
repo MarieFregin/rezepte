@@ -5,7 +5,7 @@ Our family recipes as a small website: made for the phone at the stove, prints o
 Live: https://alfstable.github.io/rezepte/
 
 ## What the site does
-- **Home page**: search by dish or ingredient (`tomat` finds everything with tomatoes), filter by tag. Search and tags end up in the URL, so a filtered list can be shared.
+- **Home page**: photo grid (the drawn dish icon when a recipe has no photo), search by dish or ingredient (`tomat` finds everything with tomatoes), filter by category or tag. Search and filters end up in the URL, so a filtered list can be shared.
 - **Recipe page**: tick off ingredients and steps (remembered on the device), change the number of servings (quantities and the Bring link follow), tap a time like `10–15 Min.` to start a timer that rings, keep the screen on while cooking, print.
 - **Bring import**: every page carries schema.org `Recipe` data. Bring's server reads it from the page URL:
 
@@ -28,9 +28,10 @@ The generated `index.html` files are committed, because GitHub Pages serves `mai
 
 ## Adding a recipe
 1. Create `recipes/<slug>.json` (lowercase, hyphens, no umlauts: `kaesespaetzle`). Copy an existing one as a start.
-2. `node tools/build.mjs` (no install needed). It stops with a clear message if something is missing or wrong.
-3. `node tools/check.mjs` (needs Playwright). Every recipe must print on **one** A4 page; shorten text if it spills.
-4. Commit everything and push to `main`. GitHub Pages publishes within about a minute.
+2. If it has a hero photo (`assets/photos/<slug>.jpg`, 16:9, 1200 px wide): `python3 tools/thumbs.py` makes the 4:3 overview thumbnail.
+3. `node tools/build.mjs` (no install needed). It stops with a clear message if something is missing or wrong.
+4. `node tools/check.mjs` (needs Playwright). Every recipe must print on **one** A4 page; shorten text if it spills.
+5. Commit everything and push to `main`. GitHub Pages publishes within about a minute.
 
 ### Recipe file format
 ```jsonc
