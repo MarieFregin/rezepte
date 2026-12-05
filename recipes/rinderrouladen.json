@@ -5,6 +5,11 @@
   "description": "Rinderrouladen mit Senf, Bauchspeck, Gewürzgurke, Möhre und Sellerie, in Rotwein-Gemüsesoße geschmort. Nach Steffen Henssler (Hensslers Schnelle Nummer), angepasst.",
   "added": "2026-12-05",
   "icon": "pot",
+  "photo": {
+    "src": "assets/photos/rinderrouladen.jpg",
+    "alt": "Zwei angeschnittene Rinderrouladen mit Gurken-Zwiebel-Füllung in glänzender brauner Soße, dahinter eine ganze Roulade",
+    "credit": "Symbolfoto"
+  },
   "servings": 2,
   "time": {
     "prep": 30,
