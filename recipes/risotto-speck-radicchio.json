@@ -5,6 +5,12 @@
   "description": "Risotto mit Weißwein und Geflügelfond, dazu knuspriger Speck, kurz gedünsteter Radicchio di Treviso, Anchovis, Pinienkerne und Parmesan. Nach einem Rezept von Kay-Henner Menge in essen & trinken, angepasst.",
   "added": "2026-12-02",
   "icon": "bowl",
+  "photo": {
+    "src": "assets/photos/risotto-speck-radicchio.jpg",
+    "alt": "Risotto in grauer Keramikschale mit Radicchio-Blättern, knusprigen Speckstreifen, einem Anchovisfilet, Pinienkernen und geriebenem Parmesan",
+    "credit": "Julia Hoersch / essen & trinken",
+    "href": "https://www.essen-und-trinken.de/rezepte/risotto-mit-speck-und-radicchio-13396268.html"
+  },
   "servings": 2,
   "time": { "prep": 10, "cook": 30, "active": 35 },
   "category": "Hauptgericht",
@@ -48,5 +54,5 @@
   "side": "Ein Fenchel-Orangen-Salat oder einfach Rucola mit Zitrone.",
   "drink": "Ein trockener Soave Classico oder Lugana; aus der Nähe ein trockener Grauburgunder.",
   "notes": ["Für Kinder die Anchovis separat reichen.", "Pro Portion laut Original 23 g Eiweiß, 43 g Fett, 83 g Kohlenhydrate."],
-  "source": { "title": "Risotto mit Speck und Radicchio", "by": "Kay-Henner Menge, essen & trinken", "url": "https://www.essen-und-trinken.de/", "remark": "aus dem Heft, Original für 2 Portionen" }
+  "source": { "title": "Risotto mit Speck und Radicchio", "by": "Kay-Henner Menge, essen & trinken", "url": "https://www.essen-und-trinken.de/rezepte/risotto-mit-speck-und-radicchio-13396268.html", "remark": "Original für 2 Portionen" }
 }
