@@ -1,0 +1,91 @@
+{
+  "name": "Kokos-Curry-Hähnchen",
+  "short": "Mildes Hähnchencurry mit Kokosmilch und Paprika, in 30 Minuten fertig.",
+  "lead": "Ein schnelles, mildes Curry aus einer Pfanne, mit Reis serviert. Ohne Zwiebeln, mit Staudensellerie für die Würze.",
+  "description": "Mildes Kokos-Curry-Hähnchen mit Paprika, Ingwer und Limette aus einer Pfanne. Nach Downshiftology (Lisa Bryan), ohne Zwiebeln angepasst.",
+  "added": "2026-12-10",
+  "icon": "bowl",
+  "servings": 4,
+  "time": {
+    "prep": 15,
+    "cook": 20,
+    "active": 25
+  },
+  "category": "Hauptgericht",
+  "cuisine": "Indisch inspiriert",
+  "tags": [
+    "Curry",
+    "Geflügel",
+    "Eine Pfanne",
+    "Familie"
+  ],
+  "nutrition": {
+    "calories": 690,
+    "protein": 44
+  },
+  "ingredients": [
+    {
+      "group": "Curry",
+      "items": [
+        { "q": "700 g", "name": "Hähnchenbrustfilet", "note": "in 2–3 cm Würfeln (oder Hähnchenschenkel ohne Knochen)" },
+        { "q": "2 EL", "name": "Olivenöl" },
+        { "q": "2 Stangen", "name": "Staudensellerie", "note": "fein gewürfelt (statt Zwiebel)" },
+        { "q": "1", "name": "rote Paprika", "note": "gewürfelt", "bring": "1 rote Paprika" },
+        { "q": "3", "name": "Knoblauchzehen", "note": "fein gehackt", "bring": "Knoblauch" },
+        { "q": "1 EL", "name": "frischer Ingwer", "note": "fein gerieben (oder 1 TL gemahlen)", "bring": "1 Stück Ingwer" },
+        { "q": "2 EL", "name": "Currypulver, mild", "bring": "Currypulver mild" },
+        { "q": "1 ½ TL", "name": "Garam Masala" },
+        { "q": "1 TL", "name": "Koriander, gemahlen" },
+        { "q": "400 ml", "name": "Kokosmilch", "note": "vollfett, 1 Dose", "bring": "1 Dose Kokosmilch (400 ml)" },
+        { "q": "1", "name": "Limette", "note": "Saft, ca. 2 EL" },
+        { "name": "Salz, Pfeffer", "bring": ["Salz", "Pfeffer"] }
+      ]
+    },
+    {
+      "group": "Dazu",
+      "items": [
+        { "q": "250 g", "name": "Basmati- oder Jasminreis", "bring": "250 g Basmatireis" },
+        { "q": "½ Bund", "name": "frischer Koriander", "note": "grob gehackt (optional)", "bring": "1 Bund Koriander", "optional": true }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "icon": "cut",
+      "title": "Reis zuerst aufsetzen.",
+      "text": "Reis nach Packung garen [15–20 Min.]. In der Zeit alles andere schneiden: Hähnchen würfeln, Sellerie und Paprika würfeln, Knoblauch hacken, Ingwer reiben."
+    },
+    {
+      "icon": "stir",
+      "title": "Gemüse andünsten, mittlere Hitze.",
+      "text": "Öl in einer großen Pfanne erhitzen. Sellerie und Paprika [3–4 Min.] dünsten, bis sie weicher werden. Knoblauch und Ingwer [1 Min.] mitrühren, bis es duftet (nicht bräunen)."
+    },
+    {
+      "icon": "sear",
+      "title": "Hähnchen mit den Gewürzen braten.",
+      "text": "Hähnchen, Currypulver, Garam Masala, gemahlenen Koriander, Salz und Pfeffer zugeben. Unter häufigem Rühren braten [5–7 Min.], bis das Fleisch rundum weiß ist."
+    },
+    {
+      "icon": "pour",
+      "title": "Kokosmilch und Limettensaft einrühren.",
+      "text": "Offen sanft köcheln [5 Min.], bis die Sauce leicht eindickt. Gar ist das Hähnchen bei 74 °C Kerntemperatur bzw. innen nicht mehr rosa und saftig."
+    },
+    {
+      "icon": "serve",
+      "title": "Abschmecken und anrichten.",
+      "text": "Mit Salz und etwas Limette nachwürzen. Reis in Schalen geben, Curry darauf, nach Wunsch mit Koriander bestreuen."
+    }
+  ],
+  "side": "Gedünsteter Pak Choi mit Knoblauch und Ingwer, oder schneller: Gurkensalat mit Joghurt.",
+  "drink": "Ein Glas trockener Riesling oder Gewürztraminer (halbtrocken), die Säure und Frucht passen zu Kokos und Limette.",
+  "notes": [
+    "Angepasst: Die Zwiebel aus dem Original ist durch Staudensellerie ersetzt (alternativ ½ Fenchelknolle). Das Rezept hat keine Chili; mildes Currypulver nehmen, dann ist es nicht scharf.",
+    "Hält im Kühlschrank 4–5 Tage (Curry und Reis getrennt), eingefroren bis 3 Monate. Kalorien laut Original, inklusive Reis."
+  ],
+  "source": {
+    "title": "Coconut Curry Chicken",
+    "by": "Lisa Bryan, Downshiftology",
+    "url": "https://downshiftology.com/recipes/coconut-curry-chicken/",
+    "remark": "Original in US-Maßen, hier metrisch umgerechnet"
+  }
+}
