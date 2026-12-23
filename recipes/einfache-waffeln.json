@@ -1,0 +1,99 @@
+{
+  "name": "Einfache Waffeln",
+  "short": "Klassische Rührteig-Waffeln mit Vanille, in 40 Minuten auf dem Tisch.",
+  "lead": "Der Klassiker aus dem Waffeleisen: goldgelb, mit Vanille und am besten noch warm.",
+  "description": "Einfache Waffeln aus Rührteig mit Butter, Eiern und Vanille, ca. 8 Stück. Nach Dr. Oetker.",
+  "added": "2026-12-22",
+  "icon": "waffle",
+  "servings": 8,
+  "yield": { "one": "Stück", "many": "Stück" },
+  "time": {
+    "prep": 20,
+    "cook": 20,
+    "active": 40
+  },
+  "category": "Gebäck",
+  "cuisine": "Deutsch",
+  "tags": [
+    "Süß",
+    "Vegetarisch",
+    "Familie"
+  ],
+  "nutrition": {
+    "calories": 400,
+    "protein": 7
+  },
+  "early": "Butter etwa 1 Std. vorher aus dem Kühlschrank nehmen, am besten auch Eier und Milch. Weiche Butter lässt sich cremig rühren, und der Teig gerinnt nicht so leicht.",
+  "ingredients": [
+    {
+      "group": "Waffelteig",
+      "items": [
+        { "q": "175 g", "name": "weiche Butter", "note": "oder Margarine", "bring": "175 g Butter" },
+        { "q": "150 g", "name": "Zucker" },
+        { "q": "1 TL", "name": "Vanille-Extrakt", "note": "flüssig, Bourbon-Vanille", "bring": "Vanille-Extrakt" },
+        { "q": "1 Prise", "name": "Salz", "bring": "Salz" },
+        { "q": "4", "name": "Eier", "note": "Größe M" },
+        { "q": "250 g", "name": "Weizenmehl", "note": "Type 405" },
+        { "q": "1 TL", "name": "Backpulver", "note": "gestrichen", "bring": "Backpulver" },
+        { "q": "100 ml", "name": "Milch", "note": "oder Wasser" }
+      ]
+    },
+    {
+      "group": "Fürs Waffeleisen",
+      "items": [
+        { "name": "etwas Speiseöl", "bring": "Speiseöl" }
+      ]
+    },
+    {
+      "group": "Zum Servieren (optional)",
+      "optional": true,
+      "items": [
+        { "name": "Puderzucker" },
+        { "name": "Schlagsahne oder Crème fraîche", "bring": "Schlagsahne" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "icon": "waffle-iron",
+      "title": "Waffeleisen vorheizen, höchste Stufe.",
+      "text": "Mehl und Backpulver in einer Schüssel mischen, Milch abmessen."
+    },
+    {
+      "icon": "stir",
+      "title": "Butter cremig rühren.",
+      "text": "Mit dem Handrührgerät geschmeidig rühren. Zucker, Vanille-Extrakt und Salz nach und nach zugeben, bis eine gebundene Masse entsteht."
+    },
+    {
+      "icon": "mix",
+      "title": "Eier einzeln unterrühren, höchste Stufe.",
+      "text": "Jedes Ei etwa ½ Minute rühren, erst dann das nächste zugeben."
+    },
+    {
+      "icon": "pour",
+      "title": "Mehl und Milch abwechselnd einrühren, mittlere Stufe.",
+      "text": "Nur kurz rühren, bis kein trockenes Mehl mehr zu sehen ist."
+    },
+    {
+      "icon": "waffle-iron",
+      "title": "Waffeln backen, mittlere Temperatur.",
+      "text": "Eisen zurückstellen und dünn mit Öl einfetten. Pro Waffel etwa 2 EL Teig hineingeben, verteilen und backen [3–4 Min.], bis sie goldgelb ist, kaum noch Dampf austritt und sie sich leicht löst."
+    },
+    {
+      "icon": "waffle",
+      "title": "Warm servieren.",
+      "text": "Sonst einzeln auf einem Gitter auskühlen lassen, gestapelt werden sie weich. Nach Wunsch mit Puderzucker und Sahne oder Crème fraîche servieren."
+    }
+  ],
+  "side": "Heiße Kirschen aus dem Glas oder Apfelmus.",
+  "drink": "Kaffee oder Kakao. Wer Weißwein mag: ein fruchtsüßer Riesling, gut gekühlt.",
+  "notes": [
+    "Die Backzeit pro Waffel ist ein Richtwert (im Original nicht angegeben) und hängt vom Waffeleisen ab. Die erste Waffel ist der Test.",
+    "Lassen sich einfrieren und im Toaster wieder knusprig aufbacken. Nährwerte pro Waffel, ohne Beilagen, aus den Angaben des Originals berechnet (347 kcal pro 100 g, 116 g pro Stück)."
+  ],
+  "source": {
+    "title": "Einfache Waffeln",
+    "by": "Dr. Oetker",
+    "url": "https://www.oetker.de/rezepte/r/einfache-waffeln"
+  }
+}
