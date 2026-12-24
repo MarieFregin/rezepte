@@ -1,15 +1,15 @@
 {
   "name": "Spekulatius-Panna-Cotta",
-  "short": "Cremiges Weihnachtsdessert mit Spekulatiusgewürz und Zimt, 15 Minuten Arbeit.",
-  "lead": "Sahnig, weihnachtlich gewürzt und gut vorzubereiten: Die Arbeit ist in 15 Minuten getan, den Rest macht der Kühlschrank.",
-  "description": "Spekulatius-Panna-Cotta mit Sahne, Zimt und Spekulatiusbröseln, 4 Portionen. Weihnachtsdessert nach Mein Backglück.",
+  "short": "Cremiges Weihnachtsdessert im Glas, mit echten Spekulatius und Sofortgelatine.",
+  "lead": "Sahnig und weihnachtlich: Der Geschmack kommt von echten Spekulatius, die in der heißen Sahne ziehen. Mit Sofortgelatine, ohne Einweichen.",
+  "description": "Spekulatius-Panna-Cotta im Glas mit Sahne, Spekulatius, Zimt und Sofortgelatine, 4 Portionen. Nach Mein Backglück, angepasst.",
   "added": "2026-12-24",
   "icon": "panna-cotta",
   "servings": 4,
   "time": {
-    "prep": 15,
-    "cook": 120,
-    "active": 15
+    "prep": 55,
+    "cook": 180,
+    "active": 20
   },
   "category": "Dessert",
   "cuisine": "Italienisch",
@@ -19,70 +19,98 @@
     "Gäste",
     "Am Vortag"
   ],
-  "nutrition": {
-    "calories": 365
-  },
-  "early": "Mindestens 2–3 Std. kühlen, am besten über Nacht. Zum Stürzen lieber die längere Zeit einplanen.",
+  "early": "Rund 4 Std. vor dem Servieren beginnen: etwa 30 Min. abkühlen und mindestens 3 Std. kühlen. Geht auch gut am Vortag.",
   "ingredients": [
     {
       "group": "Panna Cotta",
       "items": [
-        { "q": "5 Blatt", "name": "Gelatine", "bring": "Blattgelatine" },
-        { "q": "400 ml", "name": "Schlagsahne", "note": "2 Becher" },
-        { "q": "100 ml", "name": "Milch" },
-        { "q": "80 g", "name": "Zucker" },
-        { "q": "½ TL", "name": "Spekulatiusgewürz", "note": "möglichst fein gemahlen", "bring": "Spekulatiusgewürz" },
-        { "q": "½ TL", "name": "Zimt", "note": "gemahlen", "bring": "Zimt" }
+        {
+          "q": "400 ml",
+          "name": "Schlagsahne",
+          "note": "2 Becher"
+        },
+        {
+          "q": "100 ml",
+          "name": "Milch",
+          "note": "plus etwas zum Auffüllen",
+          "bring": "200 ml Milch"
+        },
+        {
+          "q": "80 g",
+          "name": "Spekulatius",
+          "note": "fein zerbröselt",
+          "bring": "100 g Spekulatius"
+        },
+        {
+          "q": "½ TL",
+          "name": "Zimt",
+          "note": "gemahlen",
+          "bring": "Zimt"
+        },
+        {
+          "q": "2 Beutel",
+          "name": "Sofortgelatine",
+          "note": "z. B. Gelatine fix, je Beutel für 250 ml"
+        },
+        {
+          "q": "60 g",
+          "name": "feiner Zucker"
+        }
       ]
     },
     {
       "group": "Zum Dekorieren",
       "items": [
-        { "name": "ein paar Spekulatius", "note": "zerbröselt", "bring": "Spekulatius" }
+        {
+          "name": "ein paar Spekulatius",
+          "note": "zerbröselt",
+          "bring": false
+        }
       ]
     }
   ],
   "steps": [
     {
-      "icon": "soak",
-      "title": "Gelatine in kaltem Wasser einweichen.",
-      "text": "Die Blätter einzeln hineinlegen und quellen lassen [10 Min.], bis sie ganz weich sind."
+      "icon": "simmer",
+      "title": "Sahne, Milch und Zimt erhitzen, mittlere Hitze.",
+      "text": "Ab und zu rühren, bis es am Rand dampft. Nicht kochen, dann vom Herd nehmen."
     },
     {
-      "icon": "simmer",
-      "title": "Sahne, Milch, Zucker und Gewürze erhitzen, mittlere Hitze.",
-      "text": "Mit dem Schneebesen rühren, bis der Zucker gelöst ist und die Mischung einmal kurz aufkocht. Sofort vom Herd nehmen."
+      "icon": "soak",
+      "title": "Spekulatiusbrösel einrühren und ziehen lassen.",
+      "text": "Zugedeckt [10 Min.] stehen lassen. Dann durch ein feines Sieb in eine Schüssel gießen und die Brösel leicht ausdrücken."
+    },
+    {
+      "icon": "mix",
+      "title": "Auf Zimmertemperatur abkühlen lassen, 20–25 °C.",
+      "text": "Dauert etwa [30 Min.], im kalten Wasserbad geht es schneller. Fehlt durch das Sieben Flüssigkeit, mit Milch auf 500 ml auffüllen."
     },
     {
       "icon": "stir",
-      "title": "Gelatine ausdrücken und auflösen.",
-      "text": "Erst in einer kleinen Menge der heißen Sahne glatt rühren, dann alles zurück in den Topf geben und gut verrühren. Ab jetzt nicht mehr kochen, sonst geliert sie schlechter."
-    },
-    {
-      "icon": "pour",
-      "title": "In 4 Gläser oder Förmchen füllen.",
-      "text": "Dabei durch ein feines Sieb gießen, wenn sich keine dunkle Gewürzschicht absetzen soll."
+      "title": "Erst die Sofortgelatine, dann den Zucker einrühren.",
+      "text": "Gelatine mit dem Schneebesen einrühren [1 Min.], bis keine Klümpchen mehr zu sehen sind. Erst danach den Zucker zugeben und rühren, bis er gelöst ist."
     },
     {
       "icon": "fridge",
-      "title": "Abdecken und kalt stellen.",
-      "text": "Im Kühlschrank fest werden lassen [2–3 Std.] oder über Nacht. Fertig, wenn die Mitte beim Rütteln nur noch leicht wackelt und nicht mehr fließt."
+      "title": "Sofort in 4 Gläser füllen und kalt stellen.",
+      "text": "Abgedeckt fest werden lassen [3 Std.] oder über Nacht. Fertig, wenn die Mitte beim Rütteln nur noch leicht wackelt und nicht mehr fließt."
     },
     {
       "icon": "panna-cotta",
-      "title": "Dekorieren und servieren.",
-      "text": "Aus Förmchen: kurz in heißes Wasser tauchen, Rand lösen und auf Teller stürzen. Spekulatiusbrösel erst jetzt darüberstreuen, dann bleiben sie knusprig."
+      "title": "Mit Bröseln bestreuen und im Glas servieren.",
+      "text": "Brösel erst kurz vor dem Servieren daraufgeben, dann bleiben sie knusprig."
     }
   ],
   "side": "Heiße Kirschen oder Orangenfilets, die Säure passt gut zur Sahne.",
   "drink": "Edelsüßer Weißwein, zum Beispiel eine Riesling Auslese, gut gekühlt.",
   "notes": [
-    "Hält abgedeckt 3–4 Tage im Kühlschrank. Gelatine ist nicht vegetarisch.",
-    "Die Gesamtzeit enthält 2 Std. Kühlzeit. Kalorien pro Portion geschätzt aus der Angabe des Originals (247 kcal pro 100 g, rund 150 g pro Portion), ohne Deko."
+    "Gegenüber dem Original geändert: Sofortgelatine statt 5 Blatt Gelatine, echte Spekulatius statt ½ TL Spekulatiusgewürz und 60 statt 80 g Zucker. Keksmenge, Zucker und Abkühlen sind noch nicht getestet. Der Geschmack ist milder als mit Gewürz.",
+    "Ein Beutel Sofortgelatine reicht für 250 ml. Zum Stürzen ist Blattgelatine zuverlässiger. Gelatine ist nicht vegetarisch."
   ],
   "source": {
     "title": "Spekulatius Panna Cotta",
     "by": "Mein Backglück",
-    "url": "https://meinbackglueck.de/spekulatius-panna-cotta/"
+    "url": "https://meinbackglueck.de/spekulatius-panna-cotta/",
+    "remark": "Original mit Blattgelatine und Spekulatiusgewürz"
   }
 }
