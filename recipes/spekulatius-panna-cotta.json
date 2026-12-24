@@ -1,0 +1,88 @@
+{
+  "name": "Spekulatius-Panna-Cotta",
+  "short": "Cremiges Weihnachtsdessert mit Spekulatiusgewürz und Zimt, 15 Minuten Arbeit.",
+  "lead": "Sahnig, weihnachtlich gewürzt und gut vorzubereiten: Die Arbeit ist in 15 Minuten getan, den Rest macht der Kühlschrank.",
+  "description": "Spekulatius-Panna-Cotta mit Sahne, Zimt und Spekulatiusbröseln, 4 Portionen. Weihnachtsdessert nach Mein Backglück.",
+  "added": "2026-12-24",
+  "icon": "panna-cotta",
+  "servings": 4,
+  "time": {
+    "prep": 15,
+    "cook": 120,
+    "active": 15
+  },
+  "category": "Dessert",
+  "cuisine": "Italienisch",
+  "tags": [
+    "Süß",
+    "Weihnachten",
+    "Gäste",
+    "Am Vortag"
+  ],
+  "nutrition": {
+    "calories": 365
+  },
+  "early": "Mindestens 2–3 Std. kühlen, am besten über Nacht. Zum Stürzen lieber die längere Zeit einplanen.",
+  "ingredients": [
+    {
+      "group": "Panna Cotta",
+      "items": [
+        { "q": "5 Blatt", "name": "Gelatine", "bring": "Blattgelatine" },
+        { "q": "400 ml", "name": "Schlagsahne", "note": "2 Becher" },
+        { "q": "100 ml", "name": "Milch" },
+        { "q": "80 g", "name": "Zucker" },
+        { "q": "½ TL", "name": "Spekulatiusgewürz", "note": "möglichst fein gemahlen", "bring": "Spekulatiusgewürz" },
+        { "q": "½ TL", "name": "Zimt", "note": "gemahlen", "bring": "Zimt" }
+      ]
+    },
+    {
+      "group": "Zum Dekorieren",
+      "items": [
+        { "name": "ein paar Spekulatius", "note": "zerbröselt", "bring": "Spekulatius" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "icon": "soak",
+      "title": "Gelatine in kaltem Wasser einweichen.",
+      "text": "Die Blätter einzeln hineinlegen und quellen lassen [10 Min.], bis sie ganz weich sind."
+    },
+    {
+      "icon": "simmer",
+      "title": "Sahne, Milch, Zucker und Gewürze erhitzen, mittlere Hitze.",
+      "text": "Mit dem Schneebesen rühren, bis der Zucker gelöst ist und die Mischung einmal kurz aufkocht. Sofort vom Herd nehmen."
+    },
+    {
+      "icon": "stir",
+      "title": "Gelatine ausdrücken und auflösen.",
+      "text": "Erst in einer kleinen Menge der heißen Sahne glatt rühren, dann alles zurück in den Topf geben und gut verrühren. Ab jetzt nicht mehr kochen, sonst geliert sie schlechter."
+    },
+    {
+      "icon": "pour",
+      "title": "In 4 Gläser oder Förmchen füllen.",
+      "text": "Dabei durch ein feines Sieb gießen, wenn sich keine dunkle Gewürzschicht absetzen soll."
+    },
+    {
+      "icon": "fridge",
+      "title": "Abdecken und kalt stellen.",
+      "text": "Im Kühlschrank fest werden lassen [2–3 Std.] oder über Nacht. Fertig, wenn die Mitte beim Rütteln nur noch leicht wackelt und nicht mehr fließt."
+    },
+    {
+      "icon": "panna-cotta",
+      "title": "Dekorieren und servieren.",
+      "text": "Aus Förmchen: kurz in heißes Wasser tauchen, Rand lösen und auf Teller stürzen. Spekulatiusbrösel erst jetzt darüberstreuen, dann bleiben sie knusprig."
+    }
+  ],
+  "side": "Heiße Kirschen oder Orangenfilets, die Säure passt gut zur Sahne.",
+  "drink": "Edelsüßer Weißwein, zum Beispiel eine Riesling Auslese, gut gekühlt.",
+  "notes": [
+    "Hält abgedeckt 3–4 Tage im Kühlschrank. Gelatine ist nicht vegetarisch.",
+    "Die Gesamtzeit enthält 2 Std. Kühlzeit. Kalorien pro Portion geschätzt aus der Angabe des Originals (247 kcal pro 100 g, rund 150 g pro Portion), ohne Deko."
+  ],
+  "source": {
+    "title": "Spekulatius Panna Cotta",
+    "by": "Mein Backglück",
+    "url": "https://meinbackglueck.de/spekulatius-panna-cotta/"
+  }
+}
