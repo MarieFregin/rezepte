@@ -1,0 +1,118 @@
+{
+  "name": "Limettenkuchen",
+  "short": "Knuspriger Mürbeteig mit luftiger Limetten-Weißwein-Creme, aus dem Kühlschrank.",
+  "lead": "Mürbeteigboden mit einer schaumigen Creme aus Limetten, Weißwein und Sahne. Frisch, nicht zu süß und gut vorzubereiten.",
+  "description": "Limettenkuchen mit Mürbeteigboden und Limetten-Weißwein-Creme aus der Springform (26 cm), 12 Stück. Nach einem Kochbuchrezept, angepasst.",
+  "added": "2026-12-25",
+  "icon": "lime-cake",
+  "servings": 12,
+  "yield": { "one": "Stück", "many": "Stück" },
+  "time": {
+    "prep": 220,
+    "cook": 20,
+    "active": 45
+  },
+  "category": "Gebäck",
+  "cuisine": "Deutsch",
+  "tags": [
+    "Süß",
+    "Gäste",
+    "Am Vortag",
+    "Kuchen"
+  ],
+  "nutrition": {
+    "calories": 270,
+    "protein": 6
+  },
+  "early": "Rund 4 Std. vor dem Servieren beginnen: Der Teig ruht 30 Min., der Boden muss auskühlen und der fertige Kuchen mindestens 2 Std. in den Kühlschrank.",
+  "ingredients": [
+    {
+      "group": "Mürbeteig",
+      "items": [
+        { "q": "200 g", "name": "Weizenmehl", "note": "plus etwas zum Ausrollen" },
+        { "q": "100 g", "name": "Butter", "note": "plus etwas für die Form" },
+        { "q": "100 g", "name": "Zucker", "bring": "250 g Zucker" },
+        { "q": "1", "name": "Ei", "bring": "5 Eier" }
+      ]
+    },
+    {
+      "group": "Limettencreme",
+      "items": [
+        { "q": "8 Blatt", "name": "weiße Gelatine" },
+        { "q": "4", "name": "Eier", "bring": false },
+        { "q": "150 g", "name": "Zucker", "bring": false },
+        { "q": "3", "name": "Bio-Limetten", "note": "Saft von allen, Schale von 1" },
+        { "q": "125 ml", "name": "Weißwein", "note": "trocken" },
+        { "q": "150 g", "name": "Schlagsahne" }
+      ]
+    },
+    {
+      "group": "Zum Blindbacken",
+      "items": [
+        { "name": "Backpapier" },
+        { "q": "ca. 500 g", "name": "getrocknete Erbsen", "note": "nur als Gewicht, nicht zum Essen", "bring": "500 g getrocknete Erbsen (zum Blindbacken)" }
+      ]
+    },
+    {
+      "group": "Zum Garnieren (optional)",
+      "optional": true,
+      "items": [
+        { "name": "Minzeblättchen", "bring": "Minze" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "icon": "mix",
+      "title": "Mehl, Butter, Zucker und Ei zu Mürbeteig verkneten.",
+      "text": "Mit den Knethaken nur, bis der Teig zusammenhält. Flach drücken, einwickeln und [30 Min.] kalt stellen."
+    },
+    {
+      "icon": "springform",
+      "title": "Ofen auf 200 °C Ober-/Unterhitze vorheizen, Springform (26 cm) fetten.",
+      "text": "Teig auf wenig Mehl rund ausrollen, in die Form legen und einen 3 cm hohen Rand andrücken."
+    },
+    {
+      "icon": "blind-bake",
+      "title": "Mit Backpapier und Erbsen beschwert blindbacken.",
+      "text": "Nach [10 Min.] Papier samt Erbsen herausheben. Offen weiterbacken [10 Min.], bis der Boden goldgelb und trocken ist. In der Form auskühlen lassen."
+    },
+    {
+      "icon": "soak",
+      "title": "Gelatine in kaltem Wasser einweichen.",
+      "text": "Etwa [5 Min.], bis sie weich ist. Inzwischen 1 Limette heiß waschen und die Schale fein abreiben, dann alle 3 auspressen."
+    },
+    {
+      "icon": "water-bath",
+      "title": "Eier, Zucker, Limettensaft, Schale und Wein über heißem Wasserbad aufschlagen.",
+      "text": "Rund [8–10 Min.], bis die Creme dick-schaumig ist und 75 °C hat. Das Wasser soll nur sieden. Über 80 °C gerinnt das Ei."
+    },
+    {
+      "icon": "stir",
+      "title": "Vom Herd nehmen, ausgedrückte Gelatine in der heißen Creme auflösen.",
+      "text": "Glatt rühren und kalt stellen. Ab [20 Min.] öfter prüfen und umrühren: Bereit ist sie, wenn ein Löffel eine Spur hinterlässt."
+    },
+    {
+      "icon": "whisk",
+      "title": "Sahne steif schlagen und sofort unterheben.",
+      "text": "Mit dem Teigschaber locker unterziehen, bevor die Creme fest wird."
+    },
+    {
+      "icon": "fridge",
+      "title": "Creme auf dem kalten Boden verstreichen und kühlen.",
+      "text": "Mindestens [2 Std.], bis die Mitte beim Rütteln nicht mehr fließt. Rand mit einem Messer lösen, mit Minze garnieren."
+    }
+  ],
+  "side": "Frische Himbeeren oder Erdbeeren.",
+  "drink": "Der restliche Weißwein, oder etwas Süßeres: Riesling Spätlese, gut gekühlt.",
+  "notes": [
+    "Das Buch nennt die Erbsen „Backerbsen“. Gemeint sind rohe, getrocknete Hülsenfrüchte, nicht die Suppeneinlage. Linsen oder Reis gehen auch, die Menge ist geschätzt. Abgekühlt aufheben und wieder zum Blindbacken verwenden.",
+    "Der Alkohol verkocht hier nicht ganz. Für Kinder den Wein durch hellen Traubensaft ersetzen (nicht getestet, wird süßer). Gelatine ist nicht vegetarisch.",
+    "Heizart, Temperatur der Creme und Gesamtzeit sind ergänzt. Nährwerte pro Stück laut Buch. Die Creme passt auch auf einen Biskuitboden."
+  ],
+  "source": {
+    "title": "Limettenkuchen",
+    "book": "Kochbuch",
+    "page": 21
+  }
+}
