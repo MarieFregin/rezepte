@@ -1,0 +1,106 @@
+{
+  "name": "Mango-Chicken-Curry mit Basmatireis",
+  "short": "Mildes, cremiges Hähnchencurry mit frischer Mango und Kokosmilch.",
+  "lead": "Fruchtig, cremig und in gut 35 Minuten fertig. Ohne Zwiebeln, mit milder Gewürzmischung statt fertiger Currypaste.",
+  "description": "Mildes Mango-Chicken-Curry mit Kokosmilch, Joghurt und Basmatireis für 2 Personen. Nach Schätze aus meiner Küche, ohne Zwiebeln und Currypaste angepasst.",
+  "added": "2026-12-25",
+  "icon": "mango-curry",
+  "servings": 2,
+  "time": {
+    "prep": 15,
+    "cook": 20,
+    "active": 30
+  },
+  "category": "Hauptgericht",
+  "cuisine": "Indisch inspiriert",
+  "tags": [
+    "Curry",
+    "Geflügel",
+    "Familie"
+  ],
+  "ingredients": [
+    {
+      "group": "Reis",
+      "items": [
+        { "q": "150 g", "name": "Basmatireis" },
+        { "q": "225 ml", "name": "kaltes Wasser", "bring": false }
+      ]
+    },
+    {
+      "group": "Curry",
+      "items": [
+        { "q": "300 g", "name": "Hähnchenbrustfilet", "note": "in 3–4 cm großen Stücken" },
+        { "q": "1 EL", "name": "neutrales Öl", "bring": "Rapsöl" },
+        { "q": "1 Stange", "name": "Staudensellerie", "note": "sehr fein gewürfelt (statt Frühlingszwiebeln)", "bring": "Staudensellerie" },
+        { "q": "3 cm", "name": "Ingwer", "note": "fein gehackt", "bring": "1 Stück Ingwer" },
+        { "q": "1", "name": "Knoblauchzehe", "note": "fein gehackt", "bring": "Knoblauch" },
+        { "q": "1 Stange", "name": "Zitronengras", "note": "angedrückt" },
+        { "q": "1 EL", "name": "Currypulver, mild", "note": "ohne Zwiebel und Chili", "bring": "Currypulver mild (Zutatenliste prüfen)" },
+        { "q": "½ TL", "name": "Kurkuma, gemahlen", "bring": "Kurkuma gemahlen" },
+        { "q": "¼ TL", "name": "Kreuzkümmel, gemahlen", "bring": "Kreuzkümmel gemahlen" },
+        { "q": "1 EL", "name": "Tomatenmark", "bring": "Tomatenmark" },
+        { "q": "200 ml", "name": "Kokosmilch" },
+        { "q": "2 EL", "name": "Mangochutney, mild", "note": "ohne Zwiebel, siehe Hinweis", "bring": "Mangochutney mild (Zutatenliste prüfen)" },
+        { "q": "150 g", "name": "griechischer Sahnejoghurt", "note": "10 % Fett, zimmerwarm", "bring": "150 g griechischer Joghurt 10 %" },
+        { "q": "1", "name": "reife Mango", "note": "gewürfelt", "bring": "1 reife Mango" },
+        { "name": "Salz, Pfeffer", "bring": ["Salz", "Pfeffer"] }
+      ]
+    },
+    {
+      "group": "Zum Bestreuen (optional)",
+      "optional": true,
+      "items": [
+        { "q": "¼ Bund", "name": "frischer Koriander", "note": "statt Frühlingszwiebelgrün", "bring": "1 Bund Koriander" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "icon": "rice",
+      "title": "Reis einweichen, dann garen.",
+      "text": "Reis waschen, abtropfen lassen und im Topf mit dem kalten Wasser einweichen [10 Min.]. Aufkochen, Deckel auflegen und bei kleiner Hitze garen [15 Min.], bis das Wasser aufgesogen ist."
+    },
+    {
+      "icon": "lemongrass",
+      "title": "Alles vorbereiten, während der Reis einweicht.",
+      "text": "Zitronengras mit einem Topfboden andrücken, damit es Aroma abgibt. Sellerie, Ingwer und Knoblauch fein schneiden, Hähnchen in Stücke schneiden."
+    },
+    {
+      "icon": "mango",
+      "title": "Mango würfeln.",
+      "text": "Schälen, das Fruchtfleisch vom Kern schneiden und in mundgerechte Würfel teilen."
+    },
+    {
+      "icon": "sear",
+      "title": "Hähnchen anbraten, hohe Hitze.",
+      "text": "Öl in einer beschichteten Pfanne erhitzen, Hähnchen rundum anbraten [2–3 Min.], bis es außen goldgelb ist. Innen darf es noch roh sein. Herausnehmen."
+    },
+    {
+      "icon": "stir",
+      "title": "Würzbasis andünsten, mittlere Hitze.",
+      "text": "Sellerie, Ingwer, Knoblauch und Zitronengras unter Rühren dünsten [4 Min.], bis der Sellerie weich ist. Gewürze und Tomatenmark kurz mitrösten [1 Min.], bis es duftet."
+    },
+    {
+      "icon": "simmer",
+      "title": "Hähnchen in der Sauce gar ziehen lassen.",
+      "text": "Kokosmilch und Chutney einrühren, Hähnchen samt Saft zugeben und sanft köcheln [6–8 Min.]. Gar ist es bei 74 °C Kerntemperatur, innen weiß und saftig."
+    },
+    {
+      "icon": "serve",
+      "title": "Vom Herd nehmen, Joghurt und Mango unterheben.",
+      "text": "Zitronengras entfernen. Joghurt erst jetzt einrühren und nicht mehr kochen, sonst flockt er. Mango zugeben, mit Salz und Pfeffer abschmecken, mit Reis servieren."
+    }
+  ],
+  "side": "Gurkensalat mit Joghurt und Minze.",
+  "drink": "Ein halbtrockener Riesling, seine Frucht passt zu Mango und Kokos.",
+  "notes": [
+    "Angepasst: Staudensellerie statt Frühlingszwiebeln. Statt gelber Currypaste (oft mit Schalotten und Chili) und Madras-Curry kommen mildes Currypulver, Kurkuma und mehr Ingwer hinein.",
+    "Zutatenliste lesen: Mangochutney und Currypulver können Zwiebel oder Chili enthalten. Ersatz fürs Chutney: 2 EL Aprikosenkonfitüre mit 1 TL Zitronensaft.",
+    "Anders als im Original gart das Hähnchen in der Sauce fertig, und der Joghurt kommt erst zum Schluss dazu."
+  ],
+  "source": {
+    "title": "Mango Chicken Curry mit Basmatireis",
+    "by": "Nileen Marie Schaldach, Schätze aus meiner Küche",
+    "url": "https://schaetzeausmeinerkueche.de/2018/03/01/mango-chicken-curry-mit-basmatireis/"
+  }
+}
