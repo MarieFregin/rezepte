@@ -1,0 +1,97 @@
+{
+  "name": "Mutabal",
+  "short": "Cremiger Auberginen-Dip mit Tahini und Zitrone, perfekt zu Fladenbrot.",
+  "lead": "Arabische Auberginencreme aus dem heißen Ofen, von Hand gehackt. Gut als Beilage, zum Frühstück oder auf dem Mezze-Teller.",
+  "description": "Mutabal, arabische Auberginencreme mit Tahini, Zitrone und Knoblauch, 4 Portionen als Beilage. Nach Welcome2Jordan, angepasst.",
+  "added": "2026-12-25",
+  "icon": "dip",
+  "servings": 4,
+  "time": {
+    "prep": 30,
+    "cook": 45,
+    "active": 20
+  },
+  "category": "Beilage",
+  "cuisine": "Arabisch",
+  "tags": [
+    "Dip",
+    "Mezze",
+    "Vegetarisch",
+    "Gäste"
+  ],
+  "nutrition": {
+    "calories": 140,
+    "protein": 3
+  },
+  "ingredients": [
+    {
+      "group": "Auberginencreme",
+      "items": [
+        { "q": "2", "name": "Auberginen", "note": "mittelgroß, lieber schlank als dick" },
+        { "q": "2 EL", "name": "Tahini", "note": "Sesammus", "bring": "Tahini (Sesammus)" },
+        { "q": "2 EL", "name": "griechischer Joghurt", "note": "10 % Fett, ungesüßt (optional)", "bring": "Griechischer Joghurt 10 %", "optional": true },
+        { "q": "½", "name": "Zitrone", "note": "Saft", "bring": "1 Zitrone" },
+        { "q": "1", "name": "Knoblauchzehe", "bring": "Knoblauch" },
+        { "q": "1 Prise", "name": "Salz", "bring": "Salz" }
+      ]
+    },
+    {
+      "group": "Zum Anrichten",
+      "items": [
+        { "q": "2 EL", "name": "Olivenöl", "bring": "Olivenöl" },
+        { "name": "Sumach", "note": "(optional)", "optional": true },
+        { "name": "Granatapfelkerne", "note": "(optional)", "bring": "1 Granatapfel", "optional": true }
+      ]
+    },
+    {
+      "group": "Dazu",
+      "items": [
+        { "name": "Fladenbrot oder Pita", "bring": "Fladenbrot" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "icon": "aubergine",
+      "title": "Ofen auf 250 °C Ober-/Unterhitze vorheizen, Auberginen einritzen.",
+      "text": "Ungeschält rundum etwa 1 cm tief einritzen, damit sie nicht platzen. Den Strunk dranlassen."
+    },
+    {
+      "icon": "oven",
+      "title": "Auf dem Blech im oberen Ofendrittel rösten.",
+      "text": "Etwa [45 Min.], bis die Haut dunkel und runzlig ist, die Auberginen zusammenfallen und ein Messer ohne Widerstand hineingleitet. Lieber 5 Min. länger als zu fest."
+    },
+    {
+      "icon": "ice-bath",
+      "title": "In eiskaltes Wasser legen, dann ausdrücken.",
+      "text": "[5 Min.] im Wasser lassen, vorsichtig ausdrücken (innen noch heiß) und weitere [5 Min.] abkühlen lassen. Gut ausgedrückt wird die Creme nicht wässrig."
+    },
+    {
+      "icon": "cut",
+      "title": "Strunk entfernen, Haut abziehen, Fruchtfleisch fein hacken.",
+      "text": "Kleine Hautreste stören nicht. Von Hand gehackt bleibt es traditionell etwas grob, mit dem Mixer wird es glatt."
+    },
+    {
+      "icon": "mix",
+      "title": "Knoblauch dazupressen, dann alles verrühren.",
+      "text": "Tahini, Zitronensaft, Salz und nach Wunsch Joghurt unterrühren, bis eine helle, gleichmäßige Creme entsteht. Mit Zitrone und Salz abschmecken."
+    },
+    {
+      "icon": "dip",
+      "title": "In einer flachen Schale anrichten.",
+      "text": "Mit dem Löffel eine Mulde ziehen, Olivenöl hineingeben, mit Sumach und Granatapfelkernen bestreuen."
+    }
+  ],
+  "side": "Warmes Fladenbrot zum Dippen. Passt auch zu gegrilltem Fleisch, Fisch und Gemüse oder mit Hummus auf den Mezze-Teller.",
+  "drink": "Trockener Weißwein mit frischer Säure, zum Beispiel Sauvignon Blanc oder Grauburgunder.",
+  "notes": [
+    "Backpapier nur verwenden, wenn 250 °C auf der Packung steht, viele Sorten sind nur bis etwa 220 °C geeignet. Sonst das Blech dünn einölen.",
+    "Für mehr Raucharoma: auf dem Gasherd direkt über der Flamme 4–5 Min. pro Seite rösten, oder auf dem Holzkohlegrill. Ohne Joghurt ist es vegan und schmeckt nussiger.",
+    "Das Original nennt 35 Min. gesamt, das gilt nur für die Gasflamme. Hier ist mit Ofen gerechnet. Kalorien laut Original, ohne Brot."
+  ],
+  "source": {
+    "title": "Mutabal",
+    "by": "Kitty, Welcome2Jordan",
+    "url": "https://welcome2jordan.com/de/mutabal/"
+  }
+}
