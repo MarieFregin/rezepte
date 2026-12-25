@@ -1,0 +1,111 @@
+{
+  "name": "Nussiger Marmorkuchen",
+  "short": "Marmorkuchen aus der Kastenform mit Walnüssen und Schokostückchen.",
+  "lead": "Heller Vanilleteig und dunkler Kakaoteig, mit Walnüssen und Schokolade in beiden. Der Eischnee macht ihn locker.",
+  "description": "Marmorkuchen mit Walnüssen und Schokostückchen aus der Kastenform, 8 Stück. Nach einem Kochbuchrezept, angepasst.",
+  "added": "2026-12-25",
+  "icon": "marble-cake",
+  "servings": 8,
+  "yield": { "one": "Stück", "many": "Stück" },
+  "time": {
+    "prep": 20,
+    "cook": 40,
+    "active": 20
+  },
+  "category": "Gebäck",
+  "cuisine": "Deutsch",
+  "tags": [
+    "Süß",
+    "Vegetarisch",
+    "Familie",
+    "Kuchen"
+  ],
+  "nutrition": {
+    "calories": 421,
+    "protein": 8
+  },
+  "early": "Butter etwa 1 Std. vorher aus dem Kühlschrank nehmen, damit sie sich cremig rühren lässt. Nach dem Backen muss der Kuchen noch auskühlen.",
+  "ingredients": [
+    {
+      "group": "Grundteig",
+      "items": [
+        { "q": "125 g", "name": "weiche Butter", "bring": "125 g Butter" },
+        { "q": "200 g", "name": "Zucker" },
+        { "q": "3", "name": "Eier" },
+        { "q": "6 EL", "name": "Milch", "bring": "Milch" },
+        { "q": "250 g", "name": "Weizenmehl", "note": "Type 405" },
+        { "q": "1 Pck.", "name": "Backpulver" }
+      ]
+    },
+    {
+      "group": "Zum Marmorieren",
+      "items": [
+        { "q": "1 Pck.", "name": "Vanillezucker", "note": "für den hellen Teig" },
+        { "q": "25 g", "name": "Kakaopulver", "note": "für den dunklen Teig", "bring": "25 g Backkakao" },
+        { "q": "50 g", "name": "Walnüsse", "bring": "50 g Walnusskerne" },
+        { "q": "1 EL", "name": "Schokostückchen", "bring": "Schokotröpfchen" }
+      ]
+    },
+    {
+      "group": "Für die Form",
+      "items": [
+        { "name": "etwas Butter zum Einfetten", "bring": false }
+      ]
+    },
+    {
+      "group": "Glasur (optional)",
+      "optional": true,
+      "items": [
+        { "name": "Schokoladen- oder Nussglasur", "bring": "Kuchenglasur Schokolade" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "icon": "loaf-tin",
+      "title": "Ofen auf 170 °C Ober-/Unterhitze vorheizen, Kastenform einfetten.",
+      "text": "Walnüsse grob hacken und mit den Schokostückchen mischen. Eier trennen."
+    },
+    {
+      "icon": "stir",
+      "title": "Butter und Zucker cremig rühren.",
+      "text": "Mit dem Handrührgerät, bis die Masse deutlich heller ist. Eigelbe und Milch zugeben, dann Mehl und Backpulver nur kurz einrühren."
+    },
+    {
+      "icon": "whisk",
+      "title": "Eiweiß steif schlagen und unterheben.",
+      "text": "Mit sauberen Rührbesen, bis Spitzen stehen bleiben. Zuerst ein Drittel in den festen Teig rühren, den Rest vorsichtig mit dem Teigschaber unterheben."
+    },
+    {
+      "icon": "mix",
+      "title": "Teig halbieren: eine Hälfte hell, eine dunkel.",
+      "text": "Vanillezucker in die eine, Kakao in die andere Hälfte rühren. Die Nuss-Schoko-Mischung auf beide verteilen."
+    },
+    {
+      "icon": "marble-cake",
+      "title": "Erst hell, dann dunkel einfüllen und marmorieren.",
+      "text": "Eine Gabel einmal spiralförmig durch beide Schichten ziehen. Nicht weiterrühren, sonst verschwindet das Muster."
+    },
+    {
+      "icon": "oven",
+      "title": "Backen, bis am Holzstäbchen kein Teig mehr klebt.",
+      "text": "Nach [40 Min.] in der Mitte prüfen, Kerntemperatur etwa 96 °C. Ist er noch feucht, in Schritten von [5 Min.] weiterbacken und bei Bedarf locker abdecken."
+    },
+    {
+      "icon": "loaf-tin",
+      "title": "Aus der Form stürzen und auf einem Gitter auskühlen lassen.",
+      "text": "Hängt er fest, ein kalt angefeuchtetes Küchentuch auf die umgedrehte Form legen. Nach Wunsch erst ganz ausgekühlt glasieren."
+    }
+  ],
+  "side": "Ein Klecks Schlagsahne.",
+  "drink": "Kaffee oder Kakao. Wer Weißwein mag: eine Riesling Spätlese, gut gekühlt.",
+  "notes": [
+    "Das Buch nennt 170 °C ohne Heizart, Ober-/Unterhitze ist hier angenommen. In einer schmalen, hohen Form kann der Kuchen länger als 40 Min. brauchen, die Stäbchenprobe entscheidet.",
+    "1 Pck. Backpulver steht so im Buch. Üblich ist ein Päckchen für 500 g Mehl, ein halbes sollte also auch reichen (nicht getestet). Nährwerte pro Stück laut Buch, ohne Glasur gerechnet."
+  ],
+  "source": {
+    "title": "Marmorkuchen, die nussige Variante",
+    "book": "Kochbuch",
+    "page": 18
+  }
+}

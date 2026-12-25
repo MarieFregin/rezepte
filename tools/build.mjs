@@ -52,6 +52,9 @@ const stepHtml = t => esc(t).replace(/\[([^\]]+)\]/g, (_, l) => {
 });
 const stepPlain = t => t.replace(/\[([^\]]+)\]/g, '$1');
 
+// Printed source without a link: "Buchtitel, S. 18"
+const bookRef = s => s.book + (s.page ? `, S. ${s.page}` : '');
+
 function bringLines(it) {
   if (it.bring === false) return [];
   if (Array.isArray(it.bring)) return it.bring;
@@ -81,7 +84,7 @@ function check(slug, r) {
   for (const g of r.ingredients) for (const it of g.items) {
     if (it.q && !parseQ(it.q)) problems.push(`${slug}: Menge "${it.q}" nicht lesbar (Format: "350 g", "ca. 1 l", "3–4 Zweige")`);
   }
-  if (!r.source.url) problems.push(`${slug}: Quelle braucht eine url`);
+  if (!r.source.url && !r.source.book) problems.push(`${slug}: Quelle braucht eine url oder ein book (gedrucktes Kochbuch)`);
 }
 
 // ---------- page chrome ----------
@@ -123,7 +126,7 @@ function recipePage(slug, r) {
   const ld = {
     '@context': 'https://schema.org', '@type': 'Recipe', url, name: r.name, description: r.description,
     author: { '@type': 'Organization', name: SITE_NAME }, datePublished: r.added,
-    isBasedOn: r.source.url,
+    isBasedOn: r.source.url || { '@type': 'CreativeWork', name: `${r.source.title}, ${bookRef(r.source)}` },
     recipeYield: r.yield ? `${r.servings} ${r.servings === 1 ? y.one : y.many}${r.yield.note ? ` (${r.yield.note})` : ''}` : String(r.servings), prepTime: iso(r.time.prep), cookTime: iso(r.time.cook), totalTime: iso(total),
     recipeCategory: r.category, recipeCuisine: r.cuisine, keywords: tags.join(', '),
     recipeIngredient: r.ingredients.flatMap(g => g.items.flatMap(it => bringLines(it).map(l => (g.optional || it.optional) ? `${l} (optional)` : l))),
@@ -147,7 +150,8 @@ function recipePage(slug, r) {
     r.nutrition ? `<div class="fact"><span class="k">Pro Portion</span><span class="v">${r.nutrition.calories} kcal${r.nutrition.protein ? `, ${r.nutrition.protein} g Eiweiß` : ''}</span></div>` : '',
   ].join('');
   const src = r.source;
-  const credit = `Angepasst nach <a href="${esc(src.url)}">${esc(src.title)}${src.by ? ` von ${esc(src.by)}` : ''}</a>${src.remark ? ` (${esc(src.remark)})` : ''}.`;
+  const srcName = `${esc(src.title)}${src.by ? ` von ${esc(src.by)}` : ''}`;
+  const credit = `Angepasst nach ${src.url ? `<a href="${esc(src.url)}">${srcName}</a>` : `„${srcName}“, ${esc(bookRef(src))}`}${src.remark ? ` (${esc(src.remark)})` : ''}.`;
   const icn = [r.icon, ...r.steps.map(s => s.icon)];
 
   return `${head({ title: `${r.name} – ${SITE_NAME}`, desc: r.description, url, depth: '../', extra: `<script type="application/ld+json">\n${JSON.stringify(ld, null, 2)}\n</script>\n` })}
